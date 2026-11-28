@@ -273,18 +273,10 @@
     51356,
     51365,
     51372,
-    51373
+    51373,
+    51399
   ],
   "log": [
-    {
-      "post_id": 50328,
-      "title": "San Silvestre Popular Valenciana 2026: carrera con disfraces el 30 de diciembre de 2026",
-      "link": "https://valenciatribal.com/san-silvestre-popular-valenciana-2026-carrera-disfraces/",
-      "processed_at": "2026-10-27T18:17:47.946638+00:00",
-      "facebook_published": true,
-      "instagram_published": true,
-      "errors": []
-    },
     {
       "post_id": 50338,
       "title": "«Més que unes Torres»: el centro de interpretación de las Torres de Serranos, hasta el 10 de enero de 2027",
@@ -1238,6 +1230,15 @@
       "title": "Lucho RK en el Roig Arena (València): «Sordo de un Pie Tour» del 28 al 30 de abril de 2027",
       "link": "https://valenciatribal.com/lucho-rk-roig-arena-valencia-28-30-abril-2027/",
       "processed_at": "2026-11-28T12:07:45.499043+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51399,
+      "title": "Tardeo Especial Navidad 2026 en el Parc Central de València: 12 de diciembre, DJs y entradas desde 6,60 €",
+      "link": "https://valenciatribal.com/tardeo-especial-navidad-parc-central-valencia-2026/",
+      "processed_at": "2026-11-28T19:59:50.687048+00:00",
       "facebook_published": false,
       "instagram_published": true,
       "errors": []
