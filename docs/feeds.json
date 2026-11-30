@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T19:09:47.391191+00:00",
+  "generated_at": "2026-11-30T01:53:40.488623+00:00",
   "items": [
     {
       "source": "visitvalencia_agenda",
@@ -226,24 +226,6 @@
       "pubDate": "Fri, 11 Sep 2026 12:07:02 +0000",
       "event_start": "2026-12-04",
       "event_end": "2026-12-06"
-    },
-    {
-      "source": "ivc_agenda",
-      "title": "Al final de las cosas",
-      "link": "https://ivc.gva.es/val/escena-val/programacio-escena/teatre-rialto-de-valencia-escena/al-final-de-las-cosas-v",
-      "pubDate": "",
-      "event_start": "2026-11-28",
-      "event_end": "2026-11-29",
-      "place": "Teatro Rialto, València"
-    },
-    {
-      "source": "ivc_agenda",
-      "title": "El retrat de dorian gray",
-      "link": "https://ivc.gva.es/val/escena-val/programacio-escena/teatre-principal-de-valencia-escena/el-retrat-de-dorian-gray-v",
-      "pubDate": "",
-      "event_start": "2026-11-28",
-      "event_end": "2026-11-29",
-      "place": "Teatre Principal de València al Teatre Martín i Soler, Valencia"
     },
     {
       "source": "ivc_agenda",
