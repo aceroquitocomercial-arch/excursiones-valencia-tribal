@@ -1,6 +1,42 @@
 {
-  "generated_at": "2026-11-30T11:27:38.688501+00:00",
+  "generated_at": "2026-12-01T01:48:57.190433+00:00",
   "items": [
+    {
+      "source": "visitvalencia_agenda",
+      "title": "Planes de Navidad en València: pista de hielo, tren y carrusel",
+      "link": "https://www.visitvalencia.com/agenda-valencia/pista-de-hielo-navidad-2026",
+      "pubDate": "Mon, 30 Nov 2026 09:00:00 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
+      "title": "Ven a disfrutar de la Navidad al IVAM de València",
+      "link": "https://www.visitvalencia.com/agenda-valencia/ven-disfrutar-de-la-navidad-al-ivam-de-valencia",
+      "pubDate": "Sun, 29 Nov 2026 10:30:29 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
+      "title": "Tributo a Daft Punk en Roig Arena",
+      "link": "https://www.visitvalencia.com/agenda-valencia/tributo-daft-punk-en-roig-arena",
+      "pubDate": "Sat, 28 Nov 2026 22:09:59 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
+      "title": "Concierto de Xoel López en Roig Arena",
+      "link": "https://www.visitvalencia.com/agenda-valencia/concierto-de-xoel-lopez-en-roig-arena",
+      "pubDate": "Sat, 28 Nov 2026 22:09:56 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
+      "title": "Concierto de SanLuis en Roig Arena",
+      "link": "https://www.visitvalencia.com/agenda-valencia/concierto-de-sanluis-en-roig-arena",
+      "pubDate": "Sat, 28 Nov 2026 13:28:07 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
+      "title": "Concierto de Pablo Alborán en Roig Arena",
+      "link": "https://www.visitvalencia.com/agenda-valencia/concierto-de-pablo-alboran-en-roig-arena",
+      "pubDate": "Sat, 28 Nov 2026 08:50:41 +0100"
+    },
     {
       "source": "visitvalencia_agenda",
       "title": "Disfruta de la cartelera de proyecciones de l’Hemisfèric València",
@@ -57,6 +93,12 @@
     },
     {
       "source": "visitvalencia_agenda",
+      "title": "Raya Real llega a Roig Arena con su espectáculo navideño «Con Alegría»",
+      "link": "https://www.visitvalencia.com/agenda-valencia/raya-real-llega-roig-arena-con-su-espectaculo-navideno-con-alegria",
+      "pubDate": "Thu, 26 Nov 2026 23:35:22 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
       "title": "Lucho RK llega a Roig Arena con «Sordo de un Pie Tour»",
       "link": "https://www.visitvalencia.com/agenda-valencia/lucho-rk-llega-roig-arena-con-sordo-de-un-pie-tour",
       "pubDate": "Thu, 26 Nov 2026 23:24:40 +0100"
@@ -108,48 +150,6 @@
       "title": "Black Friday en València: descuentos para adelantar los regalos de Navidad",
       "link": "https://www.visitvalencia.com/agenda-valencia/black-friday-en-valencia-descuentos-para-adelantar-los-regalos-de-navidad",
       "pubDate": "Wed, 25 Nov 2026 12:25:50 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "València se llena de planes infantiles para disfrutar la Navidad en familia",
-      "link": "https://www.visitvalencia.com/agenda-valencia/valencia-se-llena-de-planes-infantiles-para-disfrutar-la-navidad-en-familia",
-      "pubDate": "Wed, 25 Nov 2026 12:07:06 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "Salón del Cómic en Feria València",
-      "link": "https://www.visitvalencia.com/agenda-valencia/salon-del-comic-en-feria-valencia",
-      "pubDate": "Wed, 25 Nov 2026 10:23:22 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "Tardeo Especial Navidad en el Parc Central de València",
-      "link": "https://www.visitvalencia.com/agenda-valencia/tardeo-especial-navidad-en-el-parc-central-de-valencia",
-      "pubDate": "Wed, 25 Nov 2026 10:02:00 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "Talleres, visitas nocturnas y actividades para niños en Navidad en el CAHH",
-      "link": "https://www.visitvalencia.com/agenda-valencia/centro-de-arte-hortensia-herrero-navidad",
-      "pubDate": "Wed, 25 Nov 2026 08:58:55 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "Encendido de las luces de Navidad en València 2026",
-      "link": "https://www.visitvalencia.com/agenda-valencia/encendido-de-las-luces-de-navidad-en-valencia-2026",
-      "pubDate": "Wed, 25 Nov 2026 08:30:12 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "Concierto de L'Entourloop en Roig Arena",
-      "link": "https://www.visitvalencia.com/agenda-valencia/concierto-de-lentourloop-en-roig-arena",
-      "pubDate": "Tue, 24 Nov 2026 22:42:50 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "Conciertos de «Serialparc» en València",
-      "link": "https://www.visitvalencia.com/agenda-valencia/conciertos-de-serialparc-en-valencia",
-      "pubDate": "Tue, 24 Nov 2026 11:01:00 +0100"
     },
     {
       "source": "visitvalencia_blog",
@@ -210,14 +210,6 @@
       "title": "Obsequios muy valencianos para el Día de la Madre",
       "link": "https://blog.visitvalencia.com/regalos-dia-de-la-madre-valencia",
       "pubDate": "Wed, 29 Apr 2026 09:00:00 GMT"
-    },
-    {
-      "source": "dival_agenda",
-      "title": "Calendario Turístico Noviembre",
-      "link": "https://turisme.dival.es/turist_agenda/calendario-turistico-noviembre/",
-      "pubDate": "Mon, 09 Nov 2026 12:05:03 +0000",
-      "event_start": "2026-11-09",
-      "event_end": "2026-11-30"
     },
     {
       "source": "dival_agenda",
