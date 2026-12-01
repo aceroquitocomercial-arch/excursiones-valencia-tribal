@@ -1,6 +1,6 @@
-# 📸 Guía Completa de Automatización: Instagram Reels, Facebook & YouTube Shorts con Cloudflare R2
+# 📸 Guía Completa de Automatización: Instagram Reels & YouTube Shorts con Cloudflare R2
 
-Esta automatización permite publicar Reels en Instagram, Facebook Pages y YouTube Shorts diariamente de forma 100% desatendida.
+Esta automatización permite publicar Reels en Instagram y YouTube Shorts diariamente de forma 100% desatendida.
 Los videos se almacenan en **Cloudflare R2** (sin costes de descarga/egress) y se publican a través de las APIs oficiales (**Meta Graph API v21.0** y **YouTube Data API v3**) mediante **GitHub Actions** o ejecución local en Python.
 
 ---
@@ -23,11 +23,10 @@ Los videos se almacenan en **Cloudflare R2** (sin costes de descarga/egress) y s
    - Toma el siguiente video en orden alfabético/cronológico que tenga texto asignado para cada plataforma.
    - Resuelve el título y copy personalizado correspondiente (`textos-reels.json` o `.txt`).
    - Genera una URL pública segura para que los servidores de Meta descarguen el video, y realiza subida directa mediante streaming/chunking a YouTube Shorts.
-   - Publica en **Instagram** (5 reels/día en verano, 6 en invierno).
-   - Publica en **Facebook** en las **2 horas pico de mayor audiencia** (13:20/14:20 y 18:20).
-   - Publica en **YouTube Shorts** en las **2 horas pico de mayor audiencia** (13:20/14:20 y 18:20) para maximizar la retención y cuidar la cuota de la API de Google.
+   - Publica en **Instagram** (5 reels/día).
+   - Publica en **YouTube Shorts** en las **2 horas pico de mayor audiencia** (14:20 y 18:20) para maximizar la retención y cuidar la cuota de la API de Google.
    - Gestiona el estado de publicación con un archivo automático `.status.json` en R2.
-   - **Regla de archivado:** Solo cuando un video se ha publicado en **todas las plataformas configuradas (Instagram, Facebook y YouTube)**, se mueve automáticamente junto con su `.status.json` a `published/` (el archivo central `textos-reels.json` permanece intacto).
+   - **Regla de archivado:** Solo cuando un video se ha publicado en **todas las plataformas configuradas (Instagram y YouTube)**, se mueve automáticamente junto con su `.status.json` a `published/` (el archivo central `textos-reels.json` permanece intacto).
 
 ---
 
@@ -158,8 +157,6 @@ El repositorio ya cuenta con el flujo configurado en `.github/workflows/publish_
    - `R2_PUBLIC_DOMAIN` *(opcional)*
    - `INSTAGRAM_USER_ID`
    - `INSTAGRAM_ACCESS_TOKEN`
-   - `FACEBOOK_PAGE_ID`
-   - `FACEBOOK_PAGE_ACCESS_TOKEN`
    - `YOUTUBE_CLIENT_ID`
    - `YOUTUBE_CLIENT_SECRET`
    - `YOUTUBE_REFRESH_TOKEN`
@@ -174,7 +171,7 @@ El sistema gestiona automáticamente el cambio de estación según la normativa 
   * `18:20` *(Tarde / salida laboral y tiempo libre — 🔥 Hora Pico 2)*
   * `20:20` *(Noche / Prime Time en el sofá — máxima tasa de guardados y compartidos)*
 
-* **Facebook & YouTube Shorts (2 Videos diarios en Horas Pico de Máxima Audiencia):**
+* **YouTube Shorts (2 Videos diarios en Horas Pico de Máxima Audiencia):**
   * `14:20` *(Mediodía / hora pico de comida en España)*
   * `18:20` *(Tarde / salida del trabajo y tiempo libre)*
 
@@ -187,4 +184,4 @@ schedule:
 
 
 ### Ejecución Manual desde GitHub:
-En la pestaña **Actions** de GitHub, selecciona el flujo **Publicar Daily Reel Instagram, Facebook & YouTube Shorts** y pulsa **Run workflow**. Puedes elegir activar el modo Dry Run o indicar un video específico para probarlo inmediatamente.
+En la pestaña **Actions** de GitHub, selecciona el flujo **Publicar Daily Reel Instagram & YouTube Shorts** y pulsa **Run workflow**. Puedes elegir activar el modo Dry Run o indicar un video específico para probarlo inmediatamente.

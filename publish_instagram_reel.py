@@ -131,16 +131,14 @@ def get_spain_datetime(dt_utc: Optional[datetime.datetime] = None) -> Tuple[date
 
 
 MAX_DAILY_IG_REELS = 5
-MAX_DAILY_FB_REELS = 2
 MAX_DAILY_YT_SHORTS = 2
 
 
-def get_daily_publication_stats(s3_client=None) -> Tuple[Optional[datetime.datetime], int, int, int, list]:
+def get_daily_publication_stats(s3_client=None) -> Tuple[Optional[datetime.datetime], int, int, list]:
     """
     Consulta en Cloudflare R2 (raíz, queue/ y published/) y en la Graph API de Instagram:
     - latest_ig_dt: datetime UTC del último Reel publicado en Instagram.
     - ig_today_count: cantidad de Reels publicados HOY (fecha local de España) en Instagram.
-    - fb_today_count: cantidad de Reels publicados HOY (fecha local de España) en Facebook.
     - yt_today_count: cantidad de Shorts publicados HOY (fecha local de España) en YouTube.
     - ig_timestamps_utc: lista de datetimes UTC recientes de Reels en Instagram.
     """
@@ -149,7 +147,6 @@ def get_daily_publication_stats(s3_client=None) -> Tuple[Optional[datetime.datet
     spain_today = spain_now.date()
 
     ig_dts = []
-    fb_dts = []
     yt_dts = []
     seen_ig_ids = set()
 
@@ -177,10 +174,6 @@ def get_daily_publication_stats(s3_client=None) -> Tuple[Optional[datetime.datet
                         ig_dts.append(dt)
                         if ig_info.get("media_id"):
                             seen_ig_ids.add(str(ig_info["media_id"]))
-
-                    fb_pub_at = data.get("facebook", {}).get("published_at")
-                    if fb_pub_at:
-                        fb_dts.append(datetime.datetime.fromisoformat(fb_pub_at.replace("Z", "+00:00")))
 
                     yt_pub_at = data.get("youtube", {}).get("published_at")
                     if yt_pub_at:
@@ -220,21 +213,20 @@ def get_daily_publication_stats(s3_client=None) -> Tuple[Optional[datetime.datet
 
     latest_ig_dt = max(ig_dts) if ig_dts else None
     ig_today_count = sum(1 for dt in ig_dts if get_spain_datetime(dt)[0].date() == spain_today)
-    fb_today_count = sum(1 for dt in fb_dts if get_spain_datetime(dt)[0].date() == spain_today)
     yt_today_count = sum(1 for dt in yt_dts if get_spain_datetime(dt)[0].date() == spain_today)
 
-    return latest_ig_dt, ig_today_count, fb_today_count, yt_today_count, ig_dts
+    return latest_ig_dt, ig_today_count, yt_today_count, ig_dts
 
 
 def get_last_published_timestamp(s3_client=None) -> Optional[datetime.datetime]:
     """
     Retorna el datetime UTC del Reel más recientemente publicado en Instagram.
     """
-    latest_ig_dt, _, _, _, _ = get_daily_publication_stats(s3_client)
+    latest_ig_dt, _, _, _ = get_daily_publication_stats(s3_client)
     return latest_ig_dt
 
 
-def check_publication_schedule(cron_minute: int = 20, min_interval_minutes: int = 110, tolerance_minutes: int = 115) -> Tuple[bool, Optional[int], bool, bool, bool]:
+def check_publication_schedule(cron_minute: int = 20, min_interval_minutes: int = 110, tolerance_minutes: int = 115) -> Tuple[bool, Optional[int], bool, bool]:
     """
     Comprueba si la hora actual en España corresponde a los 5 horarios diarios de mayor eficiencia:
     - Instagram (Estrictamente 5 Reels al día todo el año — Verano e Invierno):
@@ -244,11 +236,11 @@ def check_publication_schedule(cron_minute: int = 20, min_interval_minutes: int 
       3. 14:20 (Mediodía / comida y sobremesa - 🔥 Hora Pico 1)
       4. 18:20 (Tarde / salida del trabajo y tiempo libre - 🔥 Hora Pico 2)
       5. 20:20 (Noche / Prime Time en el sofá - máxima intención de reserva y guardados)
-    - Facebook & YouTube Shorts (2 videos al día en las 2 Horas Pico de máxima audiencia):
+    - YouTube Shorts (2 videos al día en las 2 Horas Pico de máxima audiencia):
       - 14:20 (Mediodía / Comida en España)
       - 18:20 (Tarde / Salida del trabajo en España)
 
-    Retorna: (is_valid_slot, matched_spain_hour, is_summer, is_fb_slot, is_yt_slot)
+    Retorna: (is_valid_slot, matched_spain_hour, is_summer, is_yt_slot)
     """
     dt_utc = datetime.datetime.now(datetime.timezone.utc)
     spain_dt, is_summer = get_spain_datetime(dt_utc)
@@ -263,25 +255,21 @@ def check_publication_schedule(cron_minute: int = 20, min_interval_minutes: int 
     legacy_dispatch_utc = [5, 8, 11, 14, 16]
     active_utc_hours = sorted(list(set(primary_utc_hours + legacy_dispatch_utc)))
 
-    fb_target_hours = [14, 18]
     yt_target_hours = [14, 18]
     expected_reels = MAX_DAILY_IG_REELS
 
     formatted_time = spain_dt.strftime('%Y-%m-%d %H:%M:%S')
     schedule_str = ", ".join([f"{h:02d}:{cron_minute:02d}" for h in target_hours])
-    fb_schedule_str = ", ".join([f"{h:02d}:{cron_minute:02d}" for h in fb_target_hours])
     yt_schedule_str = ", ".join([f"{h:02d}:{cron_minute:02d}" for h in yt_target_hours])
     logger.info(f"🕒 Hora en España: {formatted_time} ({season})")
     logger.info(f"📅 Horarios de máxima eficiencia Instagram ({expected_reels} Reels/día): [{schedule_str}]")
-    logger.info(f"📅 Horarios activos Facebook ({MAX_DAILY_FB_REELS} Reels/día en horas pico): [{fb_schedule_str}]")
     logger.info(f"📅 Horarios activos YouTube Shorts ({MAX_DAILY_YT_SHORTS} Shorts/día en horas pico): [{yt_schedule_str}]")
 
     # 1. Consultar conteo diario real y último timestamp
-    last_pub, ig_today_count, fb_today_count, yt_today_count, ig_dts = get_daily_publication_stats()
+    last_pub, ig_today_count, yt_today_count, ig_dts = get_daily_publication_stats()
     logger.info(
         f"📊 Progreso de publicaciones hoy en España ({spain_dt.strftime('%Y-%m-%d')}): "
         f"Instagram {ig_today_count}/{MAX_DAILY_IG_REELS} | "
-        f"Facebook {fb_today_count}/{MAX_DAILY_FB_REELS} | "
         f"YouTube {yt_today_count}/{MAX_DAILY_YT_SHORTS}"
     )
 
@@ -290,7 +278,7 @@ def check_publication_schedule(cron_minute: int = 20, min_interval_minutes: int 
             f"⏸️ Límite diario alcanzado: Ya se han publicado {ig_today_count}/{MAX_DAILY_IG_REELS} Reels hoy en Instagram. "
             f"Finalizando hasta mañana."
         )
-        return False, None, is_summer, False, False
+        return False, None, is_summer, False
 
     # 2. Cooldown contra ejecuciones repetidas (ej. workflow_dispatch + schedule retrasado)
     if last_pub is not None:
@@ -300,7 +288,7 @@ def check_publication_schedule(cron_minute: int = 20, min_interval_minutes: int 
                 f"⏸️ Cooldown activo: El último Reel en Instagram se publicó hace {int(elapsed)} min "
                 f"(< {min_interval_minutes} min). Omitiendo ejecución duplicada."
             )
-            return False, None, is_summer, False, False
+            return False, None, is_summer, False
 
     # 3. Evaluar franja horaria activa y verificar que la franja no haya sido publicada ya
     matched_target = None
@@ -317,7 +305,7 @@ def check_publication_schedule(cron_minute: int = 20, min_interval_minutes: int 
                     f"⏸️ La franja UTC {uh:02d}:{cron_minute:02d} ya fue cubierta anteriormente. "
                     f"Omitiendo disparo retrasado de GitHub Actions."
                 )
-                return False, None, is_summer, False, False
+                return False, None, is_summer, False
             if abs(diff_minutes) < abs(min_diff):
                 matched_target = uh
                 min_diff = diff_minutes
@@ -325,11 +313,8 @@ def check_publication_schedule(cron_minute: int = 20, min_interval_minutes: int 
     if matched_target is not None:
         target_spain = matched_target + offset_hours
         is_peak_window = target_spain in (13, 14, 15, 17, 18, 19)
-        is_fb_slot = is_peak_window and (fb_today_count < MAX_DAILY_FB_REELS)
         is_yt_slot = is_peak_window and (yt_today_count < MAX_DAILY_YT_SHORTS)
         status_parts = [f"Instagram ({ig_today_count + 1}/{MAX_DAILY_IG_REELS})"]
-        if is_fb_slot:
-            status_parts.append(f"Facebook ({fb_today_count + 1}/{MAX_DAILY_FB_REELS})")
         if is_yt_slot:
             status_parts.append(f"YouTube Shorts ({yt_today_count + 1}/{MAX_DAILY_YT_SHORTS})")
         status_txt = " + ".join(status_parts) + " ACTIVOS"
@@ -337,15 +322,15 @@ def check_publication_schedule(cron_minute: int = 20, min_interval_minutes: int 
             f"✅ Franja válida: Slot {target_spain:02d}:{cron_minute:02d} España "
             f"(Trigger UTC {matched_target:02d}:{cron_minute:02d}, desfase: {min_diff:.1f}m) -> 🔥 {status_txt}."
         )
-        return True, target_spain, is_summer, is_fb_slot, is_yt_slot
+        return True, target_spain, is_summer, is_yt_slot
     else:
         logger.info(f"⏸️ La hora actual no coincide con ningún disparador activo de {season}. Finalizando sin cambios.")
-        return False, None, is_summer, False, False
+        return False, None, is_summer, False
 
 
 def is_scheduled_publication_time(cron_minute: int = 20, min_interval_minutes: int = 110, tolerance_minutes: int = 115) -> bool:
     """Wrapper de retrocompatibilidad para verificar si es hora de publicación."""
-    is_valid, _, _, _, _ = check_publication_schedule(cron_minute, min_interval_minutes, tolerance_minutes)
+    is_valid, _, _, _ = check_publication_schedule(cron_minute, min_interval_minutes, tolerance_minutes)
     return is_valid
 
 
@@ -433,7 +418,7 @@ def resolve_location(video_key: str) -> str:
 
 
 def build_seo_title(video_key: str) -> str:
-    """Generates an SEO-keyword rich title for Facebook Reels indexing."""
+    """Generates an SEO-keyword rich title for video indexing."""
     dest_key = get_destination_key(video_key)
     cfg = DESTINATION_CONFIG.get(dest_key, GENERAL_CONFIG)
     location_clean = resolve_location(video_key).replace(" 🏖️", "").strip()
@@ -690,15 +675,14 @@ def save_video_status(s3_client, video_key: str, status_data: dict) -> None:
         logger.error(f"Error al guardar estado de publicación en {status_key}: {e}")
 
 
-def is_video_ready_to_archive(status_data: dict, require_facebook: bool = True, require_youtube: bool = False) -> bool:
+def is_video_ready_to_archive(status_data: dict, require_youtube: bool = False) -> bool:
     """
     Determina si un video ya fue publicado en todas las plataformas requeridas
-    (Instagram, y opcionalmente Facebook y YouTube si están configuradas).
+    (Instagram, y opcionalmente YouTube si está configurada).
     """
     ig_done = status_data.get("instagram", {}).get("published", False)
-    fb_done = status_data.get("facebook", {}).get("published", False) if require_facebook else True
     yt_done = status_data.get("youtube", {}).get("published", False) if require_youtube else True
-    return bool(ig_done and fb_done and yt_done)
+    return bool(ig_done and yt_done)
 
 
 def get_next_video_from_queue(s3_client, platform: str = "instagram") -> Optional[Tuple[str, Optional[str], dict]]:
@@ -855,10 +839,10 @@ def move_video_to_published(s3_client, video_key: str):
     logger.info(f"✅ Archivos de {filename} transferidos completamente a '{PUBLISHED_PREFIX}'.")
 
 
-def check_and_archive_fully_published(s3_client, video_key: str, require_facebook: bool = True, require_youtube: bool = False) -> bool:
+def check_and_archive_fully_published(s3_client, video_key: str, require_youtube: bool = False) -> bool:
     """Verifica si el video está completamente publicado en todas las plataformas requeridas y lo archiva en published/ si corresponde."""
     status = get_video_status(s3_client, video_key)
-    if is_video_ready_to_archive(status, require_facebook=require_facebook, require_youtube=require_youtube):
+    if is_video_ready_to_archive(status, require_youtube=require_youtube):
         move_video_to_published(s3_client, video_key)
         logger.info(f"🎉 ¡{video_key} completó su ciclo en todas las plataformas requeridas y se archivó en '{PUBLISHED_PREFIX}'!")
         return True
@@ -866,9 +850,6 @@ def check_and_archive_fully_published(s3_client, video_key: str, require_faceboo
         parts = []
         ig_status = "✅ Sí" if status.get("instagram", {}).get("published") else "⏳ Pendiente"
         parts.append(f"Instagram: {ig_status}")
-        if require_facebook:
-            fb_status = "✅ Sí" if status.get("facebook", {}).get("published") else "⏳ Pendiente"
-            parts.append(f"Facebook: {fb_status}")
         if require_youtube:
             yt_status = "✅ Sí" if status.get("youtube", {}).get("published") else "⏳ Pendiente"
             parts.append(f"YouTube: {yt_status}")
@@ -1026,93 +1007,6 @@ def publish_reels_container(container_id: str) -> Tuple[str, str]:
 
 
 # -----------------------------------------------------------------------------
-# Facebook Pages Reels Logic (Publicación Simultánea)
-# -----------------------------------------------------------------------------
-def publish_facebook_reel(video_url: str, caption: str, title: Optional[str] = None) -> Optional[str]:
-    """Publishes a Reel directly to the Facebook Page using the Facebook Reels API with SEO title and caption."""
-    fb_page_id = os.getenv("FACEBOOK_PAGE_ID")
-    fb_page_token = os.getenv("FACEBOOK_PAGE_ACCESS_TOKEN")
-
-    if not fb_page_id or not fb_page_token:
-        logger.info("ℹ️ Publicación simultánea en Facebook Page no configurada. Se omite.")
-        return None
-
-    logger.info("🚀 [Facebook] Iniciando publicación de Reel en la Página de Facebook...")
-    init_url = f"https://graph.facebook.com/v21.0/{fb_page_id}/video_reels"
-
-    try:
-        # Step 1: Start upload session
-        init_resp = requests.post(
-            init_url,
-            data={"upload_phase": "start", "access_token": fb_page_token},
-            timeout=30,
-        )
-        init_data = init_resp.json()
-        if init_resp.status_code != 200 or "video_id" not in init_data:
-            err = init_data.get("error", {}).get("message", init_resp.text)
-            logger.error(f"❌ [Facebook] Error al iniciar sesión de Reel: {err}")
-            return None
-
-        video_id = init_data["video_id"]
-        upload_url = init_data.get("upload_url", f"https://rupload.facebook.com/video-upload/{video_id}")
-        logger.info(f"✅ [Facebook] Sesión iniciada con Video ID: {video_id}")
-
-        # Step 2: Transfer video via R2 public/presigned URL (with binary stream fallback)
-        logger.info("⏳ [Facebook] Transfiriendo video a los servidores de Facebook...")
-        upload_headers = {
-            "Authorization": f"OAuth {fb_page_token}",
-            "file_url": video_url,
-        }
-        upload_resp = requests.post(upload_url, headers=upload_headers, timeout=60)
-        if upload_resp.status_code not in (200, 201):
-            logger.info("ℹ️ [Facebook] file_url no aceptado directamente, transfiriendo stream binario...")
-            v_get = requests.get(video_url, stream=True, timeout=30)
-            file_size = v_get.headers.get("content-length", "")
-            binary_headers = {
-                "Authorization": f"OAuth {fb_page_token}",
-                "offset": "0",
-                "file_size": str(file_size),
-                "Content-Type": "application/octet-stream",
-            }
-            upload_resp = requests.post(
-                upload_url,
-                headers=binary_headers,
-                data=v_get.iter_content(chunk_size=1024 * 1024),
-                timeout=120,
-            )
-            if upload_resp.status_code not in (200, 201):
-                logger.error(f"❌ [Facebook] Error en la subida de video: {upload_resp.text}")
-                return None
-
-        # Step 3: Publish Reel
-        logger.info("🚀 [Facebook] Finalizando y publicando Reel en la Página de Facebook...")
-        finish_payload = {
-            "upload_phase": "finish",
-            "video_id": video_id,
-            "video_state": "PUBLISHED",
-            "description": caption,
-            "access_token": fb_page_token,
-        }
-        if title:
-            finish_payload["title"] = title
-
-        finish_resp = requests.post(init_url, data=finish_payload, timeout=30)
-        finish_data = finish_resp.json()
-        
-        fb_permalink = f"https://www.facebook.com/reel/{video_id}"
-        if finish_resp.status_code == 200 and finish_data.get("success"):
-            logger.info(f"🌟 [Facebook] ¡Reel publicado en la Página de Facebook! URL: {fb_permalink}")
-        else:
-            logger.warning(f"Aviso en la publicación de Facebook: {finish_data}")
-
-        return fb_permalink
-
-    except Exception as e:
-        logger.error(f"❌ [Facebook] Error durante la publicación en Facebook: {e}")
-        return None
-
-
-# -----------------------------------------------------------------------------
 # YouTube Shorts Logic (Publicación de Shorts)
 # -----------------------------------------------------------------------------
 def publish_youtube_short(s3_client, video_key: str, title: str, description: str, tags: Optional[list] = None) -> Optional[str]:
@@ -1228,35 +1122,27 @@ def publish_youtube_short(s3_client, video_key: str, title: str, description: st
 def run_automation(dry_run: bool = False, specific_video: Optional[str] = None, check_schedule: bool = False):
     """Main function executing the publication workflow."""
     print("=" * 70)
-    print("  VALENCIA TRIBAL - AUTOMATIZACIÓN DE INSTAGRAM, FACEBOOK & YOUTUBE")
+    print("  VALENCIA TRIBAL - AUTOMATIZACIÓN DE INSTAGRAM & YOUTUBE SHORTS")
     print("=" * 70)
 
     if dry_run:
         logger.warning("⚠️  MODO DRY-RUN ACTIVADO: No se publicará nada ni se moverán archivos.")
 
-    # 1. Configuración y validación de plataformas
-    fb_page_id = os.getenv("FACEBOOK_PAGE_ID")
-    fb_token = os.getenv("FACEBOOK_PAGE_ACCESS_TOKEN")
-    fb_configured = bool(fb_page_id and fb_token)
-
+    # 1. Configuración y validación de plataformas (Facebook desactivado)
     yt_client_id = os.getenv("YOUTUBE_CLIENT_ID")
     yt_client_secret = os.getenv("YOUTUBE_CLIENT_SECRET")
     yt_refresh_token = os.getenv("YOUTUBE_REFRESH_TOKEN")
     yt_configured = bool(yt_client_id and yt_client_secret and yt_refresh_token)
 
     should_publish_ig = True
-    should_publish_fb = fb_configured
     should_publish_yt = yt_configured
 
     if check_schedule:
-        is_valid, spain_hour, is_summer, is_fb_slot, is_yt_slot = check_publication_schedule()
+        is_valid, spain_hour, is_summer, is_yt_slot = check_publication_schedule()
         if not is_valid:
             logger.info("🏁 Finalizando ejecución según control de horarios.")
             return 0
-        should_publish_fb = fb_configured and is_fb_slot
         should_publish_yt = yt_configured and is_yt_slot
-        if fb_configured and not should_publish_fb:
-            logger.info("⏸️ Franja horaria fuera de las 2 horas pico de Facebook. Facebook descansando.")
         if yt_configured and not should_publish_yt:
             logger.info("⏸️ Franja horaria fuera de las 2 horas pico de YouTube Shorts. YouTube descansando.")
 
@@ -1298,24 +1184,6 @@ def run_automation(dry_run: bool = False, specific_video: Optional[str] = None, 
                 save_video_status(s3, video_key, status)
                 processed_videos.add(video_key)
 
-        # Facebook
-        if should_publish_fb and not status.get("facebook", {}).get("published"):
-            seo_title, caption_fb = get_platform_content(s3, video_key, platform="facebook", custom_caption_fallback=custom_caption)
-            if not caption_fb:
-                logger.warning(f"⚠️ {video_key} no tiene texto para Facebook en 'textos-reels-solo-marruecos.json' ni .txt. Se omite.")
-            elif dry_run:
-                logger.info(f"🔎 [DRY-RUN] Publicaría en Facebook: {video_key} (Título: {seo_title})")
-            else:
-                fb_permalink = publish_facebook_reel(video_url, caption_fb, title=seo_title)
-                if fb_permalink:
-                    status["facebook"] = {
-                        "published": True,
-                        "published_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
-                        "permalink": fb_permalink,
-                    }
-                    save_video_status(s3, video_key, status)
-                    processed_videos.add(video_key)
-
         # YouTube
         if should_publish_yt and not status.get("youtube", {}).get("published"):
             yt_title, caption_yt = get_platform_content(s3, video_key, platform="youtube", custom_caption_fallback=custom_caption)
@@ -1335,15 +1203,15 @@ def run_automation(dry_run: bool = False, specific_video: Optional[str] = None, 
                     processed_videos.add(video_key)
 
         if not dry_run:
-            check_and_archive_fully_published(s3, video_key, require_facebook=fb_configured, require_youtube=yt_configured)
+            check_and_archive_fully_published(s3, video_key, require_youtube=yt_configured)
         return 0
 
     # --- MODO AUTOMÁTICO DESDE COLA ---
 
-    # [Paso 1/3] Publicación en Instagram
+    # [Paso 1/2] Publicación en Instagram
     ig_video_key = None
     if should_publish_ig:
-        logger.info("--- [1/3] PROCESANDO COLA DE INSTAGRAM ---")
+        logger.info("--- [1/2] PROCESANDO COLA DE INSTAGRAM ---")
         ig_item = get_next_video_from_queue(s3, platform="instagram")
         if ig_item:
             ig_video_key, ig_custom_caption, ig_status = ig_item
@@ -1376,50 +1244,10 @@ def run_automation(dry_run: bool = False, specific_video: Optional[str] = None, 
         else:
             logger.info("ℹ️ No hay videos pendientes de publicación en Instagram.")
 
-    # [Paso 2/3] Publicación en Facebook (solo en franjas pico)
-    fb_video_key = None
-    if should_publish_fb:
-        logger.info("--- [2/3] PROCESANDO COLA DE FACEBOOK (HORA PICO) ---")
-        fb_item = get_next_video_from_queue(s3, platform="facebook")
-        if fb_item:
-            fb_video_key, fb_custom_caption, _ = fb_item
-            # Recargar estado fresco por si fb_video_key == ig_video_key
-            fb_status = get_video_status(s3, fb_video_key)
-            fb_url = get_public_video_url(s3, fb_video_key)
-            fb_title, fb_caption = get_platform_content(s3, fb_video_key, platform="facebook", custom_caption_fallback=fb_custom_caption)
-
-            if not fb_caption:
-                logger.warning(f"⚠️ {fb_video_key} no tiene texto para Facebook en 'textos-reels-solo-marruecos.json' ni .txt. Se omite.")
-            else:
-                print("-" * 70)
-                print(f"🔥 VISTA PREVIA FACEBOOK REEL [{fb_video_key}]:")
-                print(f"🏷️ Título SEO: {fb_title}")
-                print(fb_caption[:250] + ("..." if len(fb_caption) > 250 else ""))
-                print("-" * 70)
-
-                if dry_run:
-                    logger.info(f"🔎 [DRY-RUN] Facebook publicaría: {fb_video_key} (Título: {fb_title})")
-                else:
-                    fb_permalink = publish_facebook_reel(fb_url, fb_caption, title=fb_title)
-                    if fb_permalink:
-                        fb_status["facebook"] = {
-                            "published": True,
-                            "published_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
-                            "permalink": fb_permalink,
-                        }
-                        save_video_status(s3, fb_video_key, fb_status)
-                        processed_videos.add(fb_video_key)
-                        logger.info(f"✅ Estado de Facebook guardado para {fb_video_key}.")
-        else:
-            logger.info("ℹ️ No hay videos pendientes de publicación en Facebook.")
-    else:
-        if fb_configured:
-            logger.info("⏸️ Facebook descansando en esta franja (programado solo para 2 horas pico al día: 13:20 / 14:20 y 18:20).")
-
-    # [Paso 3/3] Publicación en YouTube Shorts (solo en franjas pico)
+    # [Paso 2/2] Publicación en YouTube Shorts (solo en franjas pico)
     yt_video_key = None
     if should_publish_yt:
-        logger.info("--- [3/3] PROCESANDO COLA DE YOUTUBE SHORTS (HORA PICO) ---")
+        logger.info("--- [2/2] PROCESANDO COLA DE YOUTUBE SHORTS (HORA PICO) ---")
         yt_item = get_next_video_from_queue(s3, platform="youtube")
         if yt_item:
             yt_video_key, yt_custom_caption, _ = yt_item
@@ -1455,11 +1283,11 @@ def run_automation(dry_run: bool = False, specific_video: Optional[str] = None, 
         if yt_configured:
             logger.info("⏸️ YouTube Shorts descansando en esta franja (programado solo para 2 horas pico al día).")
 
-    # [Paso 4] Comprobación de archivo a published/
+    # [Paso 3] Comprobación de archivo a published/
     # Un video solo se archiva si se ha publicado en TODAS las plataformas requeridas
     if not dry_run:
         for vkey in processed_videos:
-            check_and_archive_fully_published(s3, vkey, require_facebook=fb_configured, require_youtube=yt_configured)
+            check_and_archive_fully_published(s3, vkey, require_youtube=yt_configured)
     else:
         logger.info("🔎 [DRY-RUN] Simulación finalizada. No se archivó ningún archivo en R2.")
 
@@ -1470,7 +1298,7 @@ def run_automation(dry_run: bool = False, specific_video: Optional[str] = None, 
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="Publicar Reels en Instagram y Facebook automáticamente desde Cloudflare R2.")
+    parser = argparse.ArgumentParser(description="Publicar Reels en Instagram y YouTube Shorts automáticamente desde Cloudflare R2.")
     parser.add_argument(
         "--dry-run",
         action="store_true",
