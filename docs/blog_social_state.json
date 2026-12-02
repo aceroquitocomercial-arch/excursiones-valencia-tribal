@@ -274,54 +274,14 @@
     51365,
     51372,
     51373,
-    51399
+    51399,
+    51410,
+    51416,
+    51423,
+    51440,
+    51447
   ],
   "log": [
-    {
-      "post_id": 50338,
-      "title": "«Més que unes Torres»: el centro de interpretación de las Torres de Serranos, hasta el 10 de enero de 2027",
-      "link": "https://valenciatribal.com/centro-interpretacion-torres-de-serranos-valencia-2026/",
-      "processed_at": "2026-10-28T19:43:47.475657+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
-    {
-      "post_id": 50339,
-      "title": "Programación de otoño del Centre del Carme (CCCC) de València: del 28 de octubre al 30 de noviembre de 2026",
-      "link": "https://valenciatribal.com/programacion-otono-centre-del-carme-cccc-valencia-2026/",
-      "processed_at": "2026-10-28T19:43:59.220362+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
-    {
-      "post_id": 50345,
-      "title": "Camilo en Roig Arena (València): «Para cuando sean mayores», el 3 de julio de 2027",
-      "link": "https://valenciatribal.com/camilo-roig-arena-valencia-3-julio-2027/",
-      "processed_at": "2026-10-28T19:44:08.756999+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
-    {
-      "post_id": 50475,
-      "title": "Excursiones de un día sin coche (sin carro) desde Valencia: 5 planes en tren y bus",
-      "link": "https://valenciatribal.com/excursiones-sin-coche-desde-valencia/",
-      "processed_at": "2026-10-28T23:36:17.347694+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
-    {
-      "post_id": 50481,
-      "title": "Aniversario del Centro de Arte Hortensia Herrero en València: actividades del 10 al 15 de noviembre de 2026",
-      "link": "https://valenciatribal.com/aniversario-centro-arte-hortensia-herrero-valencia-noviembre-2026/",
-      "processed_at": "2026-10-29T09:16:58.779618+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
     {
       "post_id": 50482,
       "title": "L0rna en Roig Arena: concierto de Mala Conducta en València el 5 de marzo de 2027, entradas desde 27,95 €",
@@ -1239,6 +1199,51 @@
       "title": "Tardeo Especial Navidad 2026 en el Parc Central de València: 12 de diciembre, DJs y entradas desde 6,60 €",
       "link": "https://valenciatribal.com/tardeo-especial-navidad-parc-central-valencia-2026/",
       "processed_at": "2026-11-28T19:59:50.687048+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51410,
+      "title": "Pista de hielo de Navidad en la plaza del Ayuntamiento de València 2026: horarios y precio (10 €)",
+      "link": "https://valenciatribal.com/pista-hielo-navidad-plaza-ayuntamiento-valencia-2026/",
+      "processed_at": "2026-12-02T03:36:20.246402+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51416,
+      "title": "Navidad en el IVAM 2026: talleres en familia y visitas del 18 de diciembre al 5 de enero en València",
+      "link": "https://valenciatribal.com/navidad-ivam-valencia-2026-talleres-familia/",
+      "processed_at": "2026-12-02T03:36:32.275674+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51423,
+      "title": "Daft Funk Live en el Roig Arena (València): tributo a Daft Punk el 13 de noviembre de 2027, desde 22 €",
+      "link": "https://valenciatribal.com/daft-funk-live-tributo-daft-punk-roig-arena-valencia-13-noviembre-2027/",
+      "processed_at": "2026-12-02T03:36:44.789329+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51440,
+      "title": "Xoel López en el Roig Arena (València): «Oniria Popular» el 22 de enero de 2027, desde 33 €",
+      "link": "https://valenciatribal.com/xoel-lopez-oniria-popular-roig-arena-valencia-22-enero-2027/",
+      "processed_at": "2026-12-02T03:36:58.236920+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51447,
+      "title": "SanLuis en el Roig Arena (València): «Aunque Sea Todo World Tour» el 18 de abril de 2027, desde 57,50 €",
+      "link": "https://valenciatribal.com/sanluis-roig-arena-valencia-18-abril-2027/",
+      "processed_at": "2026-12-02T03:37:09.833476+00:00",
       "facebook_published": false,
       "instagram_published": true,
       "errors": []
