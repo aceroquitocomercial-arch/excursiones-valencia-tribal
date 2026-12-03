@@ -279,54 +279,14 @@
     51416,
     51423,
     51440,
-    51447
+    51447,
+    51454,
+    51478,
+    51479,
+    51480,
+    51498
   ],
   "log": [
-    {
-      "post_id": 50482,
-      "title": "L0rna en Roig Arena: concierto de Mala Conducta en València el 5 de marzo de 2027, entradas desde 27,95 €",
-      "link": "https://valenciatribal.com/lorna-roig-arena-valencia-5-marzo-2027/",
-      "processed_at": "2026-10-29T09:17:11.458469+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
-    {
-      "post_id": 50483,
-      "title": "Rodrigo Cuevas «La Belleza» en Roig Arena (València): 15 de octubre de 2027, entradas desde 49,50 €",
-      "link": "https://valenciatribal.com/rodrigo-cuevas-la-belleza-roig-arena-valencia-15-octubre-2027/",
-      "processed_at": "2026-10-29T09:17:24.421820+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
-    {
-      "post_id": 50506,
-      "title": "Experiencia inmersiva del Santo Cáliz en el Almudín de València: gratis hasta el 28 de febrero de 2027",
-      "link": "https://valenciatribal.com/experiencia-inmersiva-santo-caliz-almudin-valencia/",
-      "processed_at": "2026-10-29T21:17:41.385355+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
-    {
-      "post_id": 50509,
-      "title": "Five Iron Golf València: simuladores de golf bajo techo, precio desde 39 € y horarios",
-      "link": "https://valenciatribal.com/five-iron-golf-valencia-simuladores-golf-bajo-techo/",
-      "processed_at": "2026-10-29T21:17:53.609421+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
-    {
-      "post_id": 50531,
-      "title": "Russafira 2026 en el Parc Central de València: fechas, horarios y programa",
-      "link": "https://valenciatribal.com/russafira-2026-parc-central-valencia-31-octubre-1-noviembre/",
-      "processed_at": "2026-10-30T14:07:03.916923+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
     {
       "post_id": 50536,
       "title": "Remember del Arena Especial Fallas 2027 en Roig Arena: fecha, horario y artistas",
@@ -1244,6 +1204,51 @@
       "title": "SanLuis en el Roig Arena (València): «Aunque Sea Todo World Tour» el 18 de abril de 2027, desde 57,50 €",
       "link": "https://valenciatribal.com/sanluis-roig-arena-valencia-18-abril-2027/",
       "processed_at": "2026-12-02T03:37:09.833476+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51454,
+      "title": "Pablo Alborán «Sinfónico» en el Roig Arena (València): 24 de abril de 2027, desde 66 €",
+      "link": "https://valenciatribal.com/pablo-alboran-sinfonico-roig-arena-valencia-24-abril-2027/",
+      "processed_at": "2026-12-03T03:08:54.809622+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51478,
+      "title": "Música en directo y pilates gratis en el Mercado del Grao (València): planes hasta el 13 de diciembre de 2026",
+      "link": "https://valenciatribal.com/musica-directo-pilates-gratis-mercado-del-grao-valencia-diciembre-2026/",
+      "processed_at": "2026-12-03T03:09:12.742997+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51479,
+      "title": "Visitas navideñas gratis en familia a la Iglesia de los Santos Juanes (València): 5, 19 y 26 de diciembre de 2026 y 2 de enero de 2027",
+      "link": "https://valenciatribal.com/visitas-navidenas-familia-iglesia-santos-juanes-valencia-2026/",
+      "processed_at": "2026-12-03T03:09:26.120485+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51480,
+      "title": "«Gigante» con José María Pou en el Teatro Olympia de València: del 2 al 8 de diciembre de 2026, desde 22 €",
+      "link": "https://valenciatribal.com/gigante-jose-maria-pou-teatro-olympia-valencia-diciembre-2026/",
+      "processed_at": "2026-12-03T03:09:36.004650+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51498,
+      "title": "V Feria de la Trufa de Chelva 2026: el sábado 19 de diciembre en el Alto Turia",
+      "link": "https://valenciatribal.com/feria-trufa-chelva-19-diciembre-2026/",
+      "processed_at": "2026-12-03T03:09:44.641318+00:00",
       "facebook_published": false,
       "instagram_published": true,
       "errors": []
