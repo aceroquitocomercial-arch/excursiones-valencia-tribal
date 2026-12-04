@@ -74,6 +74,11 @@ else:
 # Keyword to WooCommerce Spanish Product ID mapping
 # (Ordered from most specific to general to avoid partial keyword collisions)
 KEYWORDS_MAPPING = {
+    # Fichas creadas 04/12/2026
+    "chocolate": 51592,
+    "villajoyosa": 51592,
+    "calomarde": 51594,
+    "barranco de la hoz": 51594,
     # Navidad: debe ir antes de "peñiscola" (si no, cae en Peñíscola y Sagunto 47943)
     "christmas edition": 51555,
     "peñiscola christmas": 51555,
@@ -257,6 +262,8 @@ PRODUCT_PAIRS_ES_EN = {
     50156: 50173,  # Naranjas y Paella
     51555: 51558,  # Peñíscola en Navidad (Christmas Edition)
     51561: 51562,  # Bodega y Requena (Winery tour & Requena)
+    51592: 51593,  # Museo Chocolate Valor, Villajoyosa y Benidorm
+    51594: 51596,  # Barranco de la Hoz Calomarde
 }
 
 ENGLISH_PRODUCT_IDS = set(PRODUCT_PAIRS_ES_EN.values())
