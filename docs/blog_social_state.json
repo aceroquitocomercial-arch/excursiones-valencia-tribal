@@ -290,27 +290,11 @@
     51519,
     51529,
     51537,
-    51544
+    51544,
+    51580,
+    51581
   ],
   "log": [
-    {
-      "post_id": 50579,
-      "title": "Fiesta de aniversario del Mercado de Rojas Clemente 2026: 14 de noviembre, gratis",
-      "link": "https://valenciatribal.com/fiesta-aniversario-mercado-rojas-clemente-valencia-14-noviembre-2026/",
-      "processed_at": "2026-11-02T19:41:38.819192+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
-    {
-      "post_id": 50627,
-      "title": "Japan Weekend Valencia 2026 en Feria Valencia: fechas, entradas y horarios",
-      "link": "https://valenciatribal.com/japan-weekend-valencia-2026-feria-valencia/",
-      "processed_at": "2026-11-03T08:57:48.859213+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
     {
       "post_id": 50635,
       "title": "Conciertos gratis en Nave 3 Ribes (Valencia): 5 fechas en noviembre de 2026",
@@ -1255,6 +1239,24 @@
       "title": "Melendi en el Roig Arena (València): «Pop Rock Tour» el 13 de diciembre de 2026, desde 49,50 €",
       "link": "https://valenciatribal.com/melendi-pop-rock-tour-roig-arena-valencia-13-diciembre-2026/",
       "processed_at": "2026-12-04T13:53:47.868539+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51580,
+      "title": "Cant de la Sibil·la en la Catedral de València: 16 de diciembre de 2026, gratis",
+      "link": "https://valenciatribal.com/cant-de-la-sibilla-catedral-valencia-2026/",
+      "processed_at": "2026-12-04T21:47:36.315061+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51581,
+      "title": "IRONMAN 70.3 València 2027: 18 de abril, recorrido y dónde verlo",
+      "link": "https://valenciatribal.com/ironman-70-3-valencia-2027-recorrido/",
+      "processed_at": "2026-12-04T21:47:51.621385+00:00",
       "facebook_published": false,
       "instagram_published": true,
       "errors": []
