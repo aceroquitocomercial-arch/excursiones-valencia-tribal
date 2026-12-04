@@ -24,7 +24,7 @@ Los videos se almacenan en **Cloudflare R2** (sin costes de descarga/egress) y s
    - Resuelve el título y copy personalizado correspondiente (`textos-reels.json` o `.txt`).
    - Genera una URL pública segura para que los servidores de Meta descarguen el video, y realiza subida directa mediante streaming/chunking a YouTube Shorts.
    - Publica en **Instagram** (5 reels/día).
-   - Publica en **YouTube Shorts** en las **2 horas pico de mayor audiencia** (14:20 y 18:20) para maximizar la retención y cuidar la cuota de la API de Google.
+   - Publica en **YouTube Shorts** (5 Shorts/día, en las mismas franjas que Instagram).
    - Gestiona el estado de publicación con un archivo automático `.status.json` en R2.
    - **Regla de archivado:** Solo cuando un video se ha publicado en **todas las plataformas configuradas (Instagram y YouTube)**, se mueve automáticamente junto con su `.status.json` a `published/` (el archivo central `textos-reels.json` permanece intacto).
 
@@ -171,16 +171,16 @@ El sistema gestiona automáticamente el cambio de estación según la normativa 
   * `18:20` *(Tarde / salida laboral y tiempo libre — 🔥 Hora Pico 2)*
   * `20:20` *(Noche / Prime Time en el sofá — máxima tasa de guardados y compartidos)*
 
-* **YouTube Shorts (2 Videos diarios en Horas Pico de Máxima Audiencia):**
-  * `14:20` *(Mediodía / hora pico de comida en España)*
-  * `18:20` *(Tarde / salida del trabajo y tiempo libre)*
+* **YouTube Shorts (5 Videos diarios, mismas franjas que Instagram):**
+  * `08:20`, `11:20`, `14:20`, `18:20` y `20:20`
+  * *(La subida de vídeos tiene su propia cuota en la YouTube Data API: 100 subidas/día, así que 5/día queda muy por debajo del límite)*
 
 ```yaml
 schedule:
   # Disparadores UTC combinados para España (Península / Madrid) en el minuto :20:
   - cron: '20 6,7,9,10,12,13,16,17,18,19 * * *'
 ```
-*(El script se ejecuta al minuto `:20` para evitar saturaciones de cola en GitHub Actions, con control de límite diario de 5 Reels/día y deduplicación por franja. En las 2 franjas pico publica en todas las plataformas activas; en las restantes, solo en Instagram. Ningún video se traslada a `published/` hasta que todas las redes lo hayan emitido).*
+*(El script se ejecuta al minuto `:20` para evitar saturaciones de cola en GitHub Actions, con control de límite diario de 5 Reels/día y deduplicación por franja. En cada franja publica en todas las plataformas activas (Instagram y YouTube). Ningún video se traslada a `published/` hasta que todas las redes lo hayan emitido).*
 
 
 ### Ejecución Manual desde GitHub:

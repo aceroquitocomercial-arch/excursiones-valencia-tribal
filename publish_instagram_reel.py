@@ -131,7 +131,7 @@ def get_spain_datetime(dt_utc: Optional[datetime.datetime] = None) -> Tuple[date
 
 
 MAX_DAILY_IG_REELS = 5
-MAX_DAILY_YT_SHORTS = 2
+MAX_DAILY_YT_SHORTS = 5
 
 
 def get_daily_publication_stats(s3_client=None) -> Tuple[Optional[datetime.datetime], int, int, list]:
@@ -236,9 +236,7 @@ def check_publication_schedule(cron_minute: int = 20, min_interval_minutes: int 
       3. 14:20 (Mediodía / comida y sobremesa - 🔥 Hora Pico 1)
       4. 18:20 (Tarde / salida del trabajo y tiempo libre - 🔥 Hora Pico 2)
       5. 20:20 (Noche / Prime Time en el sofá - máxima intención de reserva y guardados)
-    - YouTube Shorts (2 videos al día en las 2 Horas Pico de máxima audiencia):
-      - 14:20 (Mediodía / Comida en España)
-      - 18:20 (Tarde / Salida del trabajo en España)
+    - YouTube Shorts (5 videos al día, en las mismas 5 franjas que Instagram).
 
     Retorna: (is_valid_slot, matched_spain_hour, is_summer, is_yt_slot)
     """
@@ -255,7 +253,7 @@ def check_publication_schedule(cron_minute: int = 20, min_interval_minutes: int 
     legacy_dispatch_utc = [5, 8, 11, 14, 16]
     active_utc_hours = sorted(list(set(primary_utc_hours + legacy_dispatch_utc)))
 
-    yt_target_hours = [14, 18]
+    yt_target_hours = target_hours
     expected_reels = MAX_DAILY_IG_REELS
 
     formatted_time = spain_dt.strftime('%Y-%m-%d %H:%M:%S')
@@ -263,7 +261,7 @@ def check_publication_schedule(cron_minute: int = 20, min_interval_minutes: int 
     yt_schedule_str = ", ".join([f"{h:02d}:{cron_minute:02d}" for h in yt_target_hours])
     logger.info(f"🕒 Hora en España: {formatted_time} ({season})")
     logger.info(f"📅 Horarios de máxima eficiencia Instagram ({expected_reels} Reels/día): [{schedule_str}]")
-    logger.info(f"📅 Horarios activos YouTube Shorts ({MAX_DAILY_YT_SHORTS} Shorts/día en horas pico): [{yt_schedule_str}]")
+    logger.info(f"📅 Horarios activos YouTube Shorts ({MAX_DAILY_YT_SHORTS} Shorts/día, mismas franjas que Instagram): [{yt_schedule_str}]")
 
     # 1. Consultar conteo diario real y último timestamp
     last_pub, ig_today_count, yt_today_count, ig_dts = get_daily_publication_stats()
@@ -312,8 +310,7 @@ def check_publication_schedule(cron_minute: int = 20, min_interval_minutes: int 
 
     if matched_target is not None:
         target_spain = matched_target + offset_hours
-        is_peak_window = target_spain in (13, 14, 15, 17, 18, 19)
-        is_yt_slot = is_peak_window and (yt_today_count < MAX_DAILY_YT_SHORTS)
+        is_yt_slot = yt_today_count < MAX_DAILY_YT_SHORTS
         status_parts = [f"Instagram ({ig_today_count + 1}/{MAX_DAILY_IG_REELS})"]
         if is_yt_slot:
             status_parts.append(f"YouTube Shorts ({yt_today_count + 1}/{MAX_DAILY_YT_SHORTS})")
@@ -1144,7 +1141,7 @@ def run_automation(dry_run: bool = False, specific_video: Optional[str] = None, 
             return 0
         should_publish_yt = yt_configured and is_yt_slot
         if yt_configured and not should_publish_yt:
-            logger.info("⏸️ Franja horaria fuera de las 2 horas pico de YouTube Shorts. YouTube descansando.")
+            logger.info("⏸️ Límite diario de YouTube Shorts alcanzado. YouTube descansando.")
 
     # 2. Inicializar cliente R2
     s3 = get_r2_client()
@@ -1244,10 +1241,10 @@ def run_automation(dry_run: bool = False, specific_video: Optional[str] = None, 
         else:
             logger.info("ℹ️ No hay videos pendientes de publicación en Instagram.")
 
-    # [Paso 2/2] Publicación en YouTube Shorts (solo en franjas pico)
+    # [Paso 2/2] Publicación en YouTube Shorts (mismas franjas que Instagram)
     yt_video_key = None
     if should_publish_yt:
-        logger.info("--- [2/2] PROCESANDO COLA DE YOUTUBE SHORTS (HORA PICO) ---")
+        logger.info("--- [2/2] PROCESANDO COLA DE YOUTUBE SHORTS ---")
         yt_item = get_next_video_from_queue(s3, platform="youtube")
         if yt_item:
             yt_video_key, yt_custom_caption, _ = yt_item
@@ -1281,7 +1278,7 @@ def run_automation(dry_run: bool = False, specific_video: Optional[str] = None, 
             logger.info("ℹ️ No hay videos pendientes de publicación en YouTube Shorts.")
     else:
         if yt_configured:
-            logger.info("⏸️ YouTube Shorts descansando en esta franja (programado solo para 2 horas pico al día).")
+            logger.info("⏸️ YouTube Shorts descansando en esta franja (límite diario alcanzado).")
 
     # [Paso 3] Comprobación de archivo a published/
     # Un video solo se archiva si se ha publicado en TODAS las plataformas requeridas
