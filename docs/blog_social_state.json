@@ -284,45 +284,13 @@
     51478,
     51479,
     51480,
-    51498
+    51498,
+    51499,
+    51512,
+    51519,
+    51529
   ],
   "log": [
-    {
-      "post_id": 50536,
-      "title": "Remember del Arena Especial Fallas 2027 en Roig Arena: fecha, horario y artistas",
-      "link": "https://valenciatribal.com/remember-del-arena-especial-fallas-roig-arena-valencia-6-marzo-2027/",
-      "processed_at": "2026-10-30T14:07:16.798595+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
-    {
-      "post_id": 50541,
-      "title": "Berklee a Les Arts 2026-2027: conciertos en València, fechas y entradas",
-      "link": "https://valenciatribal.com/berklee-a-les-arts-2026-2027-conciertos-valencia/",
-      "processed_at": "2026-10-30T19:20:50.168736+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
-    {
-      "post_id": 50545,
-      "title": "Promoción BIOnadal en BIOPARC València: entrada al precio infantil hasta el 29 de noviembre de 2026",
-      "link": "https://valenciatribal.com/promocion-bionadal-bioparc-valencia-2026/",
-      "processed_at": "2026-10-30T19:21:04.134955+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
-    {
-      "post_id": 50551,
-      "title": "Homenaje a Manuel de Falla en el Palau de la Música: concierto el 7 de noviembre de 2026",
-      "link": "https://valenciatribal.com/homenaje-manuel-de-falla-palau-de-la-musica-valencia-7-noviembre-2026/",
-      "processed_at": "2026-10-30T19:21:17.316069+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
     {
       "post_id": 50556,
       "title": "Saint Etienne en Roig Arena (València): concierto de despedida el 19 de marzo de 2027",
@@ -1249,6 +1217,42 @@
       "title": "V Feria de la Trufa de Chelva 2026: el sábado 19 de diciembre en el Alto Turia",
       "link": "https://valenciatribal.com/feria-trufa-chelva-19-diciembre-2026/",
       "processed_at": "2026-12-03T03:09:44.641318+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51499,
+      "title": "Capilla del Santo Cáliz en la Catedral de Valencia: horario, precio y cómo visitarla",
+      "link": "https://valenciatribal.com/capilla-santo-caliz-catedral-valencia-horario-precio/",
+      "processed_at": "2026-12-04T04:13:28.989591+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51512,
+      "title": "Bunbury en el Roig Arena de València: «Nuevas Mutaciones Tour» el 7 de diciembre de 2026, desde 68 €",
+      "link": "https://valenciatribal.com/bunbury-nuevas-mutaciones-tour-roig-arena-valencia-7-diciembre-2026/",
+      "processed_at": "2026-12-04T04:13:44.761805+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51519,
+      "title": "Visita cultural a Ruzafa y la parroquia de San Francisco de Borja (València): lunes a las 10:00 h hasta el 31 de diciembre de 2026",
+      "link": "https://valenciatribal.com/visita-cultural-ruzafa-parroquia-san-francisco-de-borja-valencia/",
+      "processed_at": "2026-12-04T04:13:54.965743+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51529,
+      "title": "Raya Real «Con Alegría» en el Roig Arena (València): 16 de diciembre de 2026, entradas desde 26,40 €",
+      "link": "https://valenciatribal.com/raya-real-con-alegria-roig-arena-valencia-16-diciembre-2026/",
+      "processed_at": "2026-12-04T04:14:09.221401+00:00",
       "facebook_published": false,
       "instagram_published": true,
       "errors": []
