@@ -288,27 +288,11 @@
     51499,
     51512,
     51519,
-    51529
+    51529,
+    51537,
+    51544
   ],
   "log": [
-    {
-      "post_id": 50556,
-      "title": "Saint Etienne en Roig Arena (València): concierto de despedida el 19 de marzo de 2027",
-      "link": "https://valenciatribal.com/saint-etienne-roig-arena-valencia-19-marzo-2027/",
-      "processed_at": "2026-10-31T08:39:08.382401+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
-    {
-      "post_id": 50578,
-      "title": "Open House Valencia en Manises 2026: fechas, programa y entrada gratis",
-      "link": "https://valenciatribal.com/open-house-valencia-manises-7-8-noviembre-2026/",
-      "processed_at": "2026-11-02T19:41:26.580268+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
     {
       "post_id": 50579,
       "title": "Fiesta de aniversario del Mercado de Rojas Clemente 2026: 14 de noviembre, gratis",
@@ -1253,6 +1237,24 @@
       "title": "Raya Real «Con Alegría» en el Roig Arena (València): 16 de diciembre de 2026, entradas desde 26,40 €",
       "link": "https://valenciatribal.com/raya-real-con-alegria-roig-arena-valencia-16-diciembre-2026/",
       "processed_at": "2026-12-04T04:14:09.221401+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51537,
+      "title": "Ruta de los belenes de València 2026: belenes gratis hasta el 6 de enero de 2027",
+      "link": "https://valenciatribal.com/ruta-belenes-valencia-navidad-2026/",
+      "processed_at": "2026-12-04T13:53:35.855904+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51544,
+      "title": "Melendi en el Roig Arena (València): «Pop Rock Tour» el 13 de diciembre de 2026, desde 49,50 €",
+      "link": "https://valenciatribal.com/melendi-pop-rock-tour-roig-arena-valencia-13-diciembre-2026/",
+      "processed_at": "2026-12-04T13:53:47.868539+00:00",
       "facebook_published": false,
       "instagram_published": true,
       "errors": []
