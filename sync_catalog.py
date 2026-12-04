@@ -45,6 +45,7 @@ KEYWORDS_MAPPING = {
     "villajoyosa": 51592,
     "calomarde": 51594,
     "barranco de la hoz": 51594,
+    "chirel": 51600,
     # Navidad: debe ir antes de "peñiscola" (si no, cae en Peñíscola y Sagunto 47943)
     "christmas edition": 51555,
     "peñiscola christmas": 51555,
@@ -230,6 +231,7 @@ PRODUCT_PAIRS_ES_EN = {
     51561: 51562,  # Bodega y Requena (Winery tour & Requena)
     51592: 51593,  # Museo Chocolate Valor, Villajoyosa y Benidorm
     51594: 51596,  # Barranco de la Hoz Calomarde
+    51600: 51602,  # Castillo de Chirel y Cofrentes
 }
 
 ENGLISH_PRODUCT_IDS = set(PRODUCT_PAIRS_ES_EN.values())
