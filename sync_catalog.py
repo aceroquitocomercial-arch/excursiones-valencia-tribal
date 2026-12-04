@@ -40,6 +40,17 @@ else:
 # Keyword to WooCommerce Spanish Product ID mapping
 # (Ordered from most specific to general to avoid partial keyword collisions)
 KEYWORDS_MAPPING = {
+    # Navidad: debe ir antes de "peñiscola" (si no, cae en Peñíscola y Sagunto 47943)
+    "christmas edition": 51555,
+    "peñiscola christmas": 51555,
+    "peniscola christmas": 51555,
+    "peñíscola christmas": 51555,
+    "peñíscola navidad": 51555,
+    "peñiscola navidad": 51555,
+    "peniscola navidad": 51555,
+    "winery": 51561,
+    "requena": 51561,
+    "bodega": 51561,
     "alicante & guadalest": 50144,
     "alicante and guadalest": 50144,
     "alicante y guadalest": 50144,
@@ -210,6 +221,8 @@ PRODUCT_PAIRS_ES_EN = {
     50152: 50169,  # Senderismo al Castillo de Polpís (Serra d'Irta)
     50154: 50171,  # Senderismo en Chelva
     50156: 50173,  # Naranjas y Paella
+    51555: 51558,  # Peñíscola en Navidad (Christmas Edition)
+    51561: 51562,  # Bodega y Requena (Winery tour & Requena)
 }
 
 ENGLISH_PRODUCT_IDS = set(PRODUCT_PAIRS_ES_EN.values())
