@@ -140,7 +140,6 @@ MAX_DAILY_IG_REELS = 5
 MAX_DAILY_YT_SHORTS = 5
 # Facebook: 5 Reels al día, en las mismas franjas que Instagram (08:20, 11:20, 14:20, 18:20, 20:20 España)
 MAX_DAILY_FB_REELS = int(os.getenv("MAX_DAILY_FB_REELS", "5"))
-FB_TARGET_SPAIN_HOURS = [8, 11, 14, 18, 20]
 FB_MIN_INTERVAL_MINUTES = 110
 
 
@@ -1203,9 +1202,6 @@ def facebook_slot_open(s3_client, spain_hour: Optional[int], check_schedule: boo
         if elapsed < FB_MIN_INTERVAL_MINUTES:
             logger.info(f"⏸️ Facebook: el último Reel salió hace {int(elapsed)} min. Se espera a la siguiente franja.")
             return False
-    if check_schedule and spain_hour not in FB_TARGET_SPAIN_HOURS:
-        logger.info(f"⏸️ Facebook solo publica a las {', '.join(f'{h}:20' for h in FB_TARGET_SPAIN_HOURS)} (España).")
-        return False
     return True
 
 
