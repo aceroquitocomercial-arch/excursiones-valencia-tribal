@@ -292,18 +292,10 @@
     51537,
     51544,
     51580,
-    51581
+    51581,
+    51632
   ],
   "log": [
-    {
-      "post_id": 50635,
-      "title": "Conciertos gratis en Nave 3 Ribes (Valencia): 5 fechas en noviembre de 2026",
-      "link": "https://valenciatribal.com/conciertos-gratis-nave-3-ribes-valencia-noviembre-2026/",
-      "processed_at": "2026-11-03T22:11:38.821615+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
     {
       "post_id": 50636,
       "title": "Malafé en la Sala Jerusalem (Valencia): 12 de febrero de 2027, entradas desde 12 €",
@@ -1257,6 +1249,15 @@
       "title": "IRONMAN 70.3 València 2027: 18 de abril, recorrido y dónde verlo",
       "link": "https://valenciatribal.com/ironman-70-3-valencia-2027-recorrido/",
       "processed_at": "2026-12-04T21:47:51.621385+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51632,
+      "title": "Curso de fermentación en Ma Khin (Mercado de Colón, València): kimchi y encurtidos el 12 de diciembre de 2026",
+      "link": "https://valenciatribal.com/curso-fermentacion-kimchi-ma-khin-mercado-colon-valencia-12-diciembre-2026/",
+      "processed_at": "2026-12-05T12:24:39.018126+00:00",
       "facebook_published": false,
       "instagram_published": true,
       "errors": []
