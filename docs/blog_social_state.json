@@ -293,27 +293,11 @@
     51544,
     51580,
     51581,
-    51632
+    51632,
+    51637,
+    51644
   ],
   "log": [
-    {
-      "post_id": 50636,
-      "title": "Malafé en la Sala Jerusalem (Valencia): 12 de febrero de 2027, entradas desde 12 €",
-      "link": "https://valenciatribal.com/malafe-sala-jerusalem-valencia-12-febrero-2027/",
-      "processed_at": "2026-11-03T22:11:53.249366+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
-    {
-      "post_id": 50651,
-      "title": "Ars Magna en València: 7 conciertos del 13 de noviembre al 26 de diciembre de 2026, desde 15 €",
-      "link": "https://valenciatribal.com/ars-magna-conciertos-centro-historico-valencia-noviembre-diciembre-2026/",
-      "processed_at": "2026-11-04T09:37:59.205925+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
     {
       "post_id": 50652,
       "title": "Ruta de les Coques 2026 en València: coca gourmet con cerveza por 10 €, del 13 al 30 de noviembre",
@@ -1258,6 +1242,24 @@
       "title": "Curso de fermentación en Ma Khin (Mercado de Colón, València): kimchi y encurtidos el 12 de diciembre de 2026",
       "link": "https://valenciatribal.com/curso-fermentacion-kimchi-ma-khin-mercado-colon-valencia-12-diciembre-2026/",
       "processed_at": "2026-12-05T12:24:39.018126+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51637,
+      "title": "«Navidad Respira» en el Museo Iluziona de València: precios y fechas hasta el 10 de enero de 2027",
+      "link": "https://valenciatribal.com/navidad-respira-museo-iluziona-valencia-2026/",
+      "processed_at": "2026-12-05T20:46:58.644306+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51644,
+      "title": "«Maestros de la magia» con Jammes Garibo en el Roig Arena: 17 de enero de 2027, entradas desde 29 €",
+      "link": "https://valenciatribal.com/maestros-de-la-magia-jammes-garibo-roig-arena-valencia-2027/",
+      "processed_at": "2026-12-05T20:47:10.628979+00:00",
       "facebook_published": false,
       "instagram_published": true,
       "errors": []
