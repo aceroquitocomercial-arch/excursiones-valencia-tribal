@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T01:49:41.122947+00:00",
+  "generated_at": "2026-12-07T11:24:28.855961+00:00",
   "items": [
     {
       "source": "visitvalencia_agenda",
@@ -51,6 +51,12 @@
     },
     {
       "source": "visitvalencia_agenda",
+      "title": "Concierto de Rels B en Roig Arena",
+      "link": "https://www.visitvalencia.com/agenda-valencia/concierto-de-rels-b-en-roig-arena",
+      "pubDate": "Thu, 03 Dec 2026 20:54:46 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
       "title": "Descubre la ruta de los belenes de València",
       "link": "https://www.visitvalencia.com/agenda-valencia/descubre-la-ruta-de-los-belenes-de-valencia",
       "pubDate": "Thu, 03 Dec 2026 15:00:00 +0100"
@@ -60,6 +66,12 @@
       "title": "Concierto de Melendi en València",
       "link": "https://www.visitvalencia.com/agenda-valencia/concierto-de-melendi-en-valencia",
       "pubDate": "Thu, 03 Dec 2026 13:51:47 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
+      "title": "Concierto de Arde Bogotá en Estadio Ciutat de València",
+      "link": "https://www.visitvalencia.com/agenda-valencia/concierto-de-arde-bogota-en-estadio-ciutat-de-valencia",
+      "pubDate": "Thu, 03 Dec 2026 13:28:28 +0100"
     },
     {
       "source": "visitvalencia_agenda",
@@ -96,12 +108,6 @@
       "title": "Triatlón IRONMAN 70.3 en València",
       "link": "https://www.visitvalencia.com/agenda-valencia/triatlon-ironman-703-en-valencia",
       "pubDate": "Thu, 03 Dec 2026 08:42:20 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "«Navidad Respira» en el Museo Iluziona de València",
-      "link": "https://www.visitvalencia.com/agenda-valencia/navidad-respira-en-el-museo-iluziona-de-valencia",
-      "pubDate": "Wed, 02 Dec 2026 19:36:49 +0100"
     },
     {
       "source": "visitvalencia_agenda",
@@ -143,12 +149,6 @@
       "source": "visitvalencia_agenda",
       "title": "Explora Ruzafa y su historia con esta visita cultural",
       "link": "https://www.visitvalencia.com/agenda-valencia/explora-ruzafa-y-su-historia-con-esta-visita-cultural",
-      "pubDate": "Tue, 01 Dec 2026 10:00:00 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "Concierto de Bunbury en Roig Arena de València",
-      "link": "https://www.visitvalencia.com/agenda-valencia/concierto-de-bunbury-en-roig-arena-de-valencia",
       "pubDate": "Tue, 01 Dec 2026 10:00:00 +0100"
     },
     {
