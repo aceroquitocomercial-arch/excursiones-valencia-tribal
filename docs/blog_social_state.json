@@ -295,18 +295,10 @@
     51581,
     51632,
     51637,
-    51644
+    51644,
+    51675
   ],
   "log": [
-    {
-      "post_id": 50652,
-      "title": "Ruta de les Coques 2026 en València: coca gourmet con cerveza por 10 €, del 13 al 30 de noviembre",
-      "link": "https://valenciatribal.com/ruta-de-les-coques-2026-valencia-cocas-gourmet-13-30-noviembre/",
-      "processed_at": "2026-11-04T09:38:13.435081+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
     {
       "post_id": 50658,
       "title": "Ciudad de las Artes y las Ciencias de València: qué ver, cómo llegar y cuánto cuesta",
@@ -1260,6 +1252,15 @@
       "title": "«Maestros de la magia» con Jammes Garibo en el Roig Arena: 17 de enero de 2027, entradas desde 29 €",
       "link": "https://valenciatribal.com/maestros-de-la-magia-jammes-garibo-roig-arena-valencia-2027/",
       "processed_at": "2026-12-05T20:47:10.628979+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51675,
+      "title": "Rels B en el Roig Arena de València: Flakk Tour el 19 de noviembre de 2027",
+      "link": "https://valenciatribal.com/rels-b-flakk-tour-roig-arena-valencia-19-noviembre-2027/",
+      "processed_at": "2026-12-07T23:08:15.576835+00:00",
       "facebook_published": false,
       "instagram_published": true,
       "errors": []
