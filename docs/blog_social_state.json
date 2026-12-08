@@ -296,18 +296,10 @@
     51632,
     51637,
     51644,
-    51675
+    51675,
+    51683
   ],
   "log": [
-    {
-      "post_id": 50658,
-      "title": "Ciudad de las Artes y las Ciencias de València: qué ver, cómo llegar y cuánto cuesta",
-      "link": "https://valenciatribal.com/ciudad-de-las-artes-y-las-ciencias-valencia-que-ver-como-llegar-precios/",
-      "processed_at": "2026-11-04T09:38:26.193263+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
     {
       "post_id": 50662,
       "title": "«Tristesa i alegria en la vida de les girafes» en el Teatre Rialto de València: 26 de noviembre de 2026",
@@ -1261,6 +1253,15 @@
       "title": "Rels B en el Roig Arena de València: Flakk Tour el 19 de noviembre de 2027",
       "link": "https://valenciatribal.com/rels-b-flakk-tour-roig-arena-valencia-19-noviembre-2027/",
       "processed_at": "2026-12-07T23:08:15.576835+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51683,
+      "title": "Gran Concierto de Navidad 2026 en el Palau de la Música de València: 21 de diciembre desde 10 €",
+      "link": "https://valenciatribal.com/gran-concierto-navidad-valses-polcas-palau-de-la-musica-valencia-2026/",
+      "processed_at": "2026-12-08T20:26:28.343162+00:00",
       "facebook_published": false,
       "instagram_published": true,
       "errors": []
