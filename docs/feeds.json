@@ -1,6 +1,24 @@
 {
-  "generated_at": "2026-12-09T00:38:42.933339+00:00",
+  "generated_at": "2026-12-09T12:38:12.336797+00:00",
   "items": [
+    {
+      "source": "visitvalencia_agenda",
+      "title": "Fiestas de Nochevieja 2026 en València: cenas de gala, fiestas y planes especiales",
+      "link": "https://www.visitvalencia.com/agenda-valencia/fiestas-de-nochevieja-2026-en-valencia-cenas-de-gala-fiestas-y-planes-especiales",
+      "pubDate": "Wed, 09 Dec 2026 09:00:00 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
+      "title": "Expojove en Feria València: diez días de diversión en familia",
+      "link": "https://www.visitvalencia.com/agenda-valencia/expojove-en-feria-valencia-diez-dias-de-diversion-en-familia",
+      "pubDate": "Wed, 09 Dec 2026 08:25:12 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
+      "title": "«A dos pasos», feria de ilustración en el Parque Central",
+      "link": "https://www.visitvalencia.com/agenda-valencia/dos-pasos-feria-de-ilustracion-en-el-parque-central",
+      "pubDate": "Tue, 08 Dec 2026 23:18:10 +0100"
+    },
     {
       "source": "visitvalencia_agenda",
       "title": "Cursos de cocina asiática de Ma Khin en València",
@@ -134,24 +152,6 @@
       "pubDate": "Tue, 01 Dec 2026 17:15:44 +0100"
     },
     {
-      "source": "visitvalencia_agenda",
-      "title": "Visitas navideñas en familia a la Iglesia de los Santos Juanes",
-      "link": "https://www.visitvalencia.com/agenda-valencia/visitas-navidenas-en-familia-la-iglesia-de-los-santos-juanes",
-      "pubDate": "Tue, 01 Dec 2026 16:45:36 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "José Mª Pou llega al Teatro Olympia con \"Gigantes\"",
-      "link": "https://www.visitvalencia.com/agenda-valencia/jose-ma-pou-llega-al-teatro-olympia-con-gigantes",
-      "pubDate": "Tue, 01 Dec 2026 15:25:36 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "Sitios para escuchar jazz en directo en València",
-      "link": "https://www.visitvalencia.com/agenda-valencia/sitios-para-escuchar-jazz-en-directo-en-valencia",
-      "pubDate": "Tue, 01 Dec 2026 13:25:52 +0100"
-    },
-    {
       "source": "visitvalencia_blog",
       "title": "¿Dónde adquirir el souvenir más genuino de València?",
       "link": "https://blog.visitvalencia.com/donde-comprar-el-souvenir-mas-autentico-de-valencia",
@@ -210,6 +210,14 @@
       "title": "Obsequios muy valencianos para el Día de la Madre",
       "link": "https://blog.visitvalencia.com/regalos-dia-de-la-madre-valencia",
       "pubDate": "Wed, 29 Apr 2026 09:00:00 GMT"
+    },
+    {
+      "source": "dival_agenda",
+      "title": "Navidad, Temps d’estar",
+      "link": "https://turisme.dival.es/turist_agenda/navidad-temps-destar/",
+      "pubDate": "Wed, 09 Dec 2026 12:19:36 +0000",
+      "event_start": "2026-12-09",
+      "event_end": "2027-01-06"
     },
     {
       "source": "dival_agenda",
