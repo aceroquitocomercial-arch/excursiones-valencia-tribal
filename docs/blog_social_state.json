@@ -297,36 +297,12 @@
     51637,
     51644,
     51675,
-    51683
+    51683,
+    51691,
+    51692,
+    51693
   ],
   "log": [
-    {
-      "post_id": 50662,
-      "title": "«Tristesa i alegria en la vida de les girafes» en el Teatre Rialto de València: 26 de noviembre de 2026",
-      "link": "https://valenciatribal.com/tristesa-i-alegria-en-la-vida-de-les-girafes-teatre-rialto-valencia-2026/",
-      "processed_at": "2026-11-05T10:51:53.872415+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
-    {
-      "post_id": 50668,
-      "title": "«Un monstruo viene a verme» en el Teatre Martín i Soler de València: 20 de diciembre de 2026",
-      "link": "https://valenciatribal.com/un-monstruo-viene-a-verme-teatre-martin-i-soler-valencia-2026/",
-      "processed_at": "2026-11-05T10:52:06.863127+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
-    {
-      "post_id": 50678,
-      "title": "Valencia Mar Windsurfer Festival 2026: fechas, horarios y cómo llegar",
-      "link": "https://valenciatribal.com/valencia-mar-windsurfer-festival-2026-poblados-maritimos/",
-      "processed_at": "2026-11-05T18:29:19.575821+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
     {
       "post_id": 50682,
       "title": "Ara Malikian en el Palau de Congressos de València: 27 de diciembre de 2026, entradas desde 60 €",
@@ -1262,6 +1238,33 @@
       "title": "Gran Concierto de Navidad 2026 en el Palau de la Música de València: 21 de diciembre desde 10 €",
       "link": "https://valenciatribal.com/gran-concierto-navidad-valses-polcas-palau-de-la-musica-valencia-2026/",
       "processed_at": "2026-12-08T20:26:28.343162+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51691,
+      "title": "Expojove 2026 en Feria València: fechas, horarios y entradas desde 3 €",
+      "link": "https://valenciatribal.com/expojove-2026-feria-valencia-26-diciembre-4-enero/",
+      "processed_at": "2026-12-09T18:44:37.080605+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51692,
+      "title": "«A dos pasos», feria de ilustración en Nave 3 Ribes (València): 26 de diciembre de 2026",
+      "link": "https://valenciatribal.com/a-dos-pasos-feria-ilustracion-nave-3-ribes-valencia-26-diciembre-2026/",
+      "processed_at": "2026-12-09T18:44:49.115014+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51693,
+      "title": "Navidad «Temps d’estar» de la Diputació de València 2026-2027: programa y actividades gratis",
+      "link": "https://valenciatribal.com/navidad-temps-destar-diputacio-valencia-2026-2027/",
+      "processed_at": "2026-12-09T18:45:01.001709+00:00",
       "facebook_published": false,
       "instagram_published": true,
       "errors": []
