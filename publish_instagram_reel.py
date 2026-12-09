@@ -138,8 +138,10 @@ def get_spain_datetime(dt_utc: Optional[datetime.datetime] = None) -> Tuple[date
 
 MAX_DAILY_IG_REELS = 5
 MAX_DAILY_YT_SHORTS = 5
-# Facebook: 5 Reels al día, en las mismas franjas que Instagram (08:20, 11:20, 14:20, 18:20, 20:20 España)
-MAX_DAILY_FB_REELS = int(os.getenv("MAX_DAILY_FB_REELS", "5"))
+# Facebook: 2 Reels al día, en las franjas de las 14:20 y 20:20 (hora de España)
+MAX_DAILY_FB_REELS = int(os.getenv("MAX_DAILY_FB_REELS", "2"))
+# Ventanas (hora de España, inicio incluido y fin excluido); cubren retrasos de GitHub Actions
+FB_WINDOWS = ((14, 18), (20, 24))
 FB_MIN_INTERVAL_MINUTES = 110
 
 
@@ -1197,6 +1199,17 @@ def facebook_slot_open(s3_client, spain_hour: Optional[int], check_schedule: boo
     if fb_today >= MAX_DAILY_FB_REELS:
         logger.info("⏸️ Límite diario de Reels en Facebook alcanzado.")
         return False
+    if check_schedule:
+        spain_now = get_spain_datetime(datetime.datetime.now(datetime.timezone.utc))[0]
+        window = next((w for w in FB_WINDOWS if w[0] <= spain_now.hour < w[1]), None)
+        if window is None:
+            logger.info("⏸️ Facebook: fuera de sus franjas (14:20 y 20:20 España).")
+            return False
+        if last_fb is not None:
+            last_spain = get_spain_datetime(last_fb)[0]
+            if last_spain.date() == spain_now.date() and window[0] <= last_spain.hour < window[1]:
+                logger.info("⏸️ Facebook: esta franja ya está cubierta.")
+                return False
     if last_fb is not None:
         elapsed = (datetime.datetime.now(datetime.timezone.utc) - last_fb).total_seconds() / 60.0
         if elapsed < FB_MIN_INTERVAL_MINUTES:
@@ -1468,7 +1481,7 @@ def run_automation(dry_run: bool = False, specific_video: Optional[str] = None, 
         else:
             logger.info("ℹ️ No hay videos pendientes de publicación en Instagram.")
 
-    # [Paso 2/3] Publicación en Facebook (5 Reels/día, mismas franjas que Instagram)
+    # [Paso 2/3] Publicación en Facebook (2 Reels/día: 14:20 y 20:20 España)
     if should_publish_fb:
         logger.info("--- [2/3] PROCESANDO COLA DE FACEBOOK ---")
         fb_item = get_next_video_from_queue(s3, platform="facebook")

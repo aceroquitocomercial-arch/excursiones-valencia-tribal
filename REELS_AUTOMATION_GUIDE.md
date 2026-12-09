@@ -24,6 +24,7 @@ Los videos se almacenan en **Cloudflare R2** (sin costes de descarga/egress) y s
    - Resuelve el título y copy personalizado correspondiente (`textos-reels.json` o `.txt`).
    - Genera una URL pública segura para que los servidores de Meta descarguen el video, y realiza subida directa mediante streaming/chunking a YouTube Shorts.
    - Publica en **Instagram** (5 reels/día).
+   - Publica en **Facebook** (2 reels/día: 14:20 y 20:20 hora de España).
    - Publica en **YouTube Shorts** (5 Shorts/día, en las mismas franjas que Instagram).
    - Gestiona el estado de publicación con un archivo automático `.status.json` en R2.
    - **Regla de archivado:** Solo cuando un video se ha publicado en **todas las plataformas configuradas (Instagram y YouTube)**, se mueve automáticamente junto con su `.status.json` a `published/` (el archivo central `textos-reels.json` permanece intacto).
