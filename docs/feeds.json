@@ -1,6 +1,36 @@
 {
-  "generated_at": "2026-12-09T12:38:12.336797+00:00",
+  "generated_at": "2026-12-10T04:03:22.044791+00:00",
   "items": [
+    {
+      "source": "visitvalencia_agenda",
+      "title": "Visita la cúpula de las Escuelas Pías en València",
+      "link": "https://www.visitvalencia.com/agenda-valencia/visita-la-cupula-de-las-escuelas-pias-en-valencia",
+      "pubDate": "Wed, 09 Dec 2026 14:00:00 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
+      "title": "Comedia «La Gran Cena» en la Sala Russafa",
+      "link": "https://www.visitvalencia.com/agenda-valencia/comedia-la-gran-cena-en-la-sala-russafa",
+      "pubDate": "Wed, 09 Dec 2026 12:19:00 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
+      "title": "Dulces típicos de la Navidad valenciana",
+      "link": "https://www.visitvalencia.com/agenda-valencia/dulces-tipicos-de-la-navidad-valenciana",
+      "pubDate": "Wed, 09 Dec 2026 11:46:09 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
+      "title": "Tardeo Especial Navidad en el Parc Central de València",
+      "link": "https://www.visitvalencia.com/agenda-valencia/tardeo-especial-navidad-en-el-parc-central-de-valencia",
+      "pubDate": "Wed, 09 Dec 2026 10:02:00 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
+      "title": "Explora Ruzafa y su historia con esta visita cultural",
+      "link": "https://www.visitvalencia.com/agenda-valencia/explora-ruzafa-y-su-historia-con-esta-visita-cultural",
+      "pubDate": "Wed, 09 Dec 2026 10:00:00 +0100"
+    },
     {
       "source": "visitvalencia_agenda",
       "title": "Fiestas de Nochevieja 2026 en València: cenas de gala, fiestas y planes especiales",
@@ -15,9 +45,21 @@
     },
     {
       "source": "visitvalencia_agenda",
+      "title": "Partidas de pilota valenciana en el Trinquet Pelayo de València",
+      "link": "https://www.visitvalencia.com/agenda-valencia/partidas-de-pilota-valenciana-en-el-trinquet-pelayo-de-valencia",
+      "pubDate": "Wed, 09 Dec 2026 08:00:00 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
       "title": "«A dos pasos», feria de ilustración en el Parque Central",
       "link": "https://www.visitvalencia.com/agenda-valencia/dos-pasos-feria-de-ilustracion-en-el-parque-central",
       "pubDate": "Tue, 08 Dec 2026 23:18:10 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
+      "title": "«Navidad bajo el mar» en el Oceanogràfic de València",
+      "link": "https://www.visitvalencia.com/agenda-valencia/navidad-bajo-el-mar-en-el-oceanografic-de-valencia",
+      "pubDate": "Tue, 08 Dec 2026 14:00:07 +0100"
     },
     {
       "source": "visitvalencia_agenda",
@@ -108,48 +150,6 @@
       "title": "Entradas Bioparc Valencia",
       "link": "https://www.visitvalencia.com/shop/entradas-turisticas/entradas-bioparc-valencia",
       "pubDate": "Thu, 03 Dec 2026 10:19:38 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "Cant de la Sibil·la en la Catedral de València",
-      "link": "https://www.visitvalencia.com/agenda-valencia/cant-de-la-sibilla-en-la-catedral-de-valencia",
-      "pubDate": "Thu, 03 Dec 2026 10:00:00 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "Tribunal de las Aguas: patrimonio UNESCO cada jueves y en directo",
-      "link": "https://www.visitvalencia.com/agenda-valencia/tribunal-de-las-aguas-patrimonio-unesco-cada-jueves-y-en-directo",
-      "pubDate": "Thu, 03 Dec 2026 09:00:00 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "Restaurantes para celebrar la Navidad de 2026 en València",
-      "link": "https://www.visitvalencia.com/agenda-valencia/restaurantes-para-celebrar-la-navidad-de-2026-en-valencia",
-      "pubDate": "Thu, 03 Dec 2026 08:59:43 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "Triatlón IRONMAN 70.3 en València",
-      "link": "https://www.visitvalencia.com/agenda-valencia/triatlon-ironman-703-en-valencia",
-      "pubDate": "Thu, 03 Dec 2026 08:42:20 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "La Capilla del Santo Cáliz",
-      "link": "https://www.visitvalencia.com/santocaliz/capilla",
-      "pubDate": "Wed, 02 Dec 2026 10:00:00 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "«Maestros de la magia» con Jammes Garibo en Roig Arena",
-      "link": "https://www.visitvalencia.com/agenda-valencia/maestros-de-la-magia-con-jammes-garibo-en-roig-arena",
-      "pubDate": "Wed, 02 Dec 2026 07:25:14 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "Música en directo y pilates en el Mercado del Grao",
-      "link": "https://www.visitvalencia.com/agenda-valencia/musica-en-directo-y-pilates-en-el-mercado-del-grao",
-      "pubDate": "Tue, 01 Dec 2026 17:15:44 +0100"
     },
     {
       "source": "visitvalencia_blog",
