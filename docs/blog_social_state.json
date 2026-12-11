@@ -303,38 +303,12 @@
     51693,
     51710,
     51711,
-    51719
+    51719,
+    51728,
+    51734,
+    51740
   ],
   "log": [
-    {
-      "post_id": 50692,
-      "title": "Nueva colección del Centro de Arte Hortensia Herrero en València: más de 40 obras, entrada 12 € y horarios",
-      "link": "https://valenciatribal.com/nueva-coleccion-centro-arte-hortensia-herrero-valencia/",
-      "processed_at": "2026-11-06T12:42:01.171457+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
-    {
-      "post_id": 50703,
-      "title": "Día de Tierra Bobal 2026 en Requena: del 9 al 15 de noviembre, jornada gratuita el 14",
-      "link": "https://valenciatribal.com/dia-de-tierra-bobal-2026-requena/",
-      "processed_at": "2026-11-07T11:15:31.449851+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
-    {
-      "post_id": 50725,
-      "title": "Feria de la Manzana Esperiega 2026 en Casas Bajas: del 20 al 22 de noviembre, gratis",
-      "link": "https://valenciatribal.com/feria-manzana-esperiega-casas-bajas-2026/",
-      "processed_at": "2026-11-10T09:09:41.711435+00:00",
-      "facebook_published": false,
-      "instagram_published": false,
-      "errors": [
-        "Instagram: HTTP 400 calling https://graph.instagram.com/v21.0/17841438488090248/media: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Azoed-J41Hv4K03llCzYByv\"}}"
-      ]
-    },
     {
       "post_id": 50736,
       "title": "Barraca del Tío Aranda en El Palmar: visitas guiadas en noviembre de 2026, horario y precio",
@@ -1268,6 +1242,33 @@
       "title": "Navidad bajo el mar en el Oceanogràfic de València 2026: fechas, talleres y precio",
       "link": "https://valenciatribal.com/navidad-bajo-el-mar-oceanografic-valencia-2026/",
       "processed_at": "2026-12-11T01:05:00.294720+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51728,
+      "title": "Mostra Artesania del Mercado de Colón (València): artesanía gratis del 17 de diciembre de 2026 al 5 de enero de 2027",
+      "link": "https://valenciatribal.com/mostra-artesania-mercado-colon-valencia-navidad-2026/",
+      "processed_at": "2026-12-11T16:22:51.558520+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51734,
+      "title": "Fuegos artificiales de Navidad en la plaza del Ayuntamiento de València: sábados a las 20:30 hasta el 2 de enero de 2027, gratis",
+      "link": "https://valenciatribal.com/fuegos-artificiales-navidad-plaza-ayuntamiento-valencia-2026/",
+      "processed_at": "2026-12-11T16:23:06.400755+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51740,
+      "title": "Hens en el Roig Arena de València: «Una Mudanza Tour» el 11 de diciembre de 2026, entradas desde 26 €",
+      "link": "https://valenciatribal.com/hens-una-mudanza-tour-roig-arena-valencia-11-diciembre-2026/",
+      "processed_at": "2026-12-11T16:23:20.181491+00:00",
       "facebook_published": false,
       "instagram_published": true,
       "errors": []
