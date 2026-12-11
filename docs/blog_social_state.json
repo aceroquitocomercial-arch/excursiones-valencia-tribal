@@ -300,36 +300,12 @@
     51683,
     51691,
     51692,
-    51693
+    51693,
+    51710,
+    51711,
+    51719
   ],
   "log": [
-    {
-      "post_id": 50682,
-      "title": "Ara Malikian en el Palau de Congressos de València: 27 de diciembre de 2026, entradas desde 60 €",
-      "link": "https://valenciatribal.com/ara-malikian-palau-de-congressos-valencia-27-diciembre-2026/",
-      "processed_at": "2026-11-05T18:29:33.752498+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
-    {
-      "post_id": 50686,
-      "title": "La Crida de las Fallas 2027 en las Torres de Serranos: 28 de febrero, hora y cómo llegar",
-      "link": "https://valenciatribal.com/crida-fallas-2027-torres-de-serranos-valencia-28-febrero/",
-      "processed_at": "2026-11-05T18:29:45.673336+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
-    {
-      "post_id": 50691,
-      "title": "Secret Market en València 2026: hasta el 8 de noviembre, entrada gratis y descuentos de hasta el 70 %",
-      "link": "https://valenciatribal.com/secret-market-valencia-noviembre-2026/",
-      "processed_at": "2026-11-06T12:41:48.166415+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
     {
       "post_id": 50692,
       "title": "Nueva colección del Centro de Arte Hortensia Herrero en València: más de 40 obras, entrada 12 € y horarios",
@@ -1265,6 +1241,33 @@
       "title": "Navidad «Temps d’estar» de la Diputació de València 2026-2027: programa y actividades gratis",
       "link": "https://valenciatribal.com/navidad-temps-destar-diputacio-valencia-2026-2027/",
       "processed_at": "2026-12-09T18:45:01.001709+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51710,
+      "title": "«La Gran Cena» en la Sala Russafa de València: del 10 de diciembre de 2026 al 31 de enero de 2027, horarios y entradas",
+      "link": "https://valenciatribal.com/la-gran-cena-sala-russafa-valencia-2026-2027/",
+      "processed_at": "2026-12-11T01:04:41.956746+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51711,
+      "title": "Dulces típicos de la Navidad valenciana: pastissets de moniato, turrón, peladillas y roscón",
+      "link": "https://valenciatribal.com/dulces-tipicos-navidad-valenciana/",
+      "processed_at": "2026-12-11T01:04:51.368034+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51719,
+      "title": "Navidad bajo el mar en el Oceanogràfic de València 2026: fechas, talleres y precio",
+      "link": "https://valenciatribal.com/navidad-bajo-el-mar-oceanografic-valencia-2026/",
+      "processed_at": "2026-12-11T01:05:00.294720+00:00",
       "facebook_published": false,
       "instagram_published": true,
       "errors": []
