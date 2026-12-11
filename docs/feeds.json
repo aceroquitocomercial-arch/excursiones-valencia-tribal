@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-10T19:32:28.512030+00:00",
+  "generated_at": "2026-12-11T10:08:19.704569+00:00",
   "items": [
-    {
-      "source": "visitvalencia_agenda",
-      "title": "Concierto de Álex Ubago en València",
-      "link": "https://www.visitvalencia.com/agenda-valencia/concierto-de-alex-ubago-en-valencia",
-      "pubDate": "Thu, 10 Dec 2026 15:26:22 +0100"
-    },
     {
       "source": "visitvalencia_agenda",
       "title": "Concierto de Hens en València",
       "link": "https://www.visitvalencia.com/agenda-valencia/concierto-de-hens-en-valencia",
       "pubDate": "Thu, 10 Dec 2026 15:21:55 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
+      "title": "Comedia «La función que sale mal» en València",
+      "link": "https://www.visitvalencia.com/agenda-valencia/comedia-la-funcion-que-sale-mal-en-valencia",
+      "pubDate": "Thu, 10 Dec 2026 14:32:44 +0100"
     },
     {
       "source": "visitvalencia_agenda",
@@ -60,6 +60,12 @@
       "title": "Mercado de Navidad y actividades en la Ciudad de las Artes y las Ciencias",
       "link": "https://www.visitvalencia.com/agenda-valencia/mercado-de-navidad-y-actividades-en-la-ciudad-de-las-artes-y-las-ciencias",
       "pubDate": "Thu, 10 Dec 2026 08:20:12 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
+      "title": "Espectáculo de dinosaurios «Jurassic Game» en València",
+      "link": "https://www.visitvalencia.com/agenda-valencia/espectaculo-de-dinosaurios-jurassic-game-en-valencia",
+      "pubDate": "Thu, 10 Dec 2026 08:13:22 +0100"
     },
     {
       "source": "visitvalencia_agenda",
@@ -144,12 +150,6 @@
       "title": "«Navidad bajo el mar» en el Oceanogràfic de València",
       "link": "https://www.visitvalencia.com/agenda-valencia/navidad-bajo-el-mar-en-el-oceanografic-de-valencia",
       "pubDate": "Tue, 08 Dec 2026 14:00:07 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "Cursos de cocina asiática de Ma Khin en València",
-      "link": "https://www.visitvalencia.com/agenda-valencia/cursos-de-cocina-asiatica-de-ma-khin-en-valencia",
-      "pubDate": "Fri, 04 Dec 2026 12:36:47 +0100"
     },
     {
       "source": "visitvalencia_blog",
