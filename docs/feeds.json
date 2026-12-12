@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-12T04:06:29.446470+00:00",
+  "generated_at": "2026-12-12T20:37:39.655661+00:00",
   "items": [
+    {
+      "source": "visitvalencia_agenda",
+      "title": "FMS World Series 2026 en Roig Arena",
+      "link": "https://www.visitvalencia.com/agenda-valencia/fms-world-series-2026-en-roig-arena",
+      "pubDate": "Sat, 12 Dec 2026 13:38:18 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
+      "title": "Exposiciones, talleres y visitas guiadas en el CCCC",
+      "link": "https://www.visitvalencia.com/agenda-valencia/exposiciones-talleres-y-visitas-guiadas-en-el-cccc",
+      "pubDate": "Sat, 12 Dec 2026 13:00:00 +0100"
+    },
     {
       "source": "visitvalencia_agenda",
       "title": "València, Capital Europea de la Innovación 2027: así se refleja en la experiencia de visitar la ciudad",
@@ -30,6 +42,12 @@
       "title": "Obra de teatro «Las chicas del 27» en el Teatre Talia",
       "link": "https://www.visitvalencia.com/agenda-valencia/obra-de-teatro-las-chicas-del-27-en-el-teatre-talia",
       "pubDate": "Thu, 10 Dec 2026 21:18:25 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
+      "title": "C. Marí arranca su gira «Primer Peak Tour» en Roig Arena",
+      "link": "https://www.visitvalencia.com/agenda-valencia/c-mari-arranca-su-gira-primer-peak-tour-en-roig-arena",
+      "pubDate": "Thu, 10 Dec 2026 20:56:51 +0100"
     },
     {
       "source": "visitvalencia_agenda",
@@ -134,24 +152,6 @@
       "pubDate": "Wed, 09 Dec 2026 14:00:00 +0100"
     },
     {
-      "source": "visitvalencia_agenda",
-      "title": "La Vila del Nadal convierte la Plaza de Manises en el corazón de la Navidad en València",
-      "link": "https://www.visitvalencia.com/agenda-valencia/la-vila-del-nadal-en-valencia",
-      "pubDate": "Wed, 09 Dec 2026 12:31:30 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "Comedia «La Gran Cena» en la Sala Russafa",
-      "link": "https://www.visitvalencia.com/agenda-valencia/comedia-la-gran-cena-en-la-sala-russafa",
-      "pubDate": "Wed, 09 Dec 2026 12:19:00 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "Dulces típicos de la Navidad valenciana",
-      "link": "https://www.visitvalencia.com/agenda-valencia/dulces-tipicos-de-la-navidad-valenciana",
-      "pubDate": "Wed, 09 Dec 2026 11:46:09 +0100"
-    },
-    {
       "source": "visitvalencia_blog",
       "title": "¿Dónde adquirir el souvenir más genuino de València?",
       "link": "https://blog.visitvalencia.com/donde-comprar-el-souvenir-mas-autentico-de-valencia",
@@ -240,7 +240,7 @@
       "title": "Ix laboratori de dramatúrgia insula dramataria josep lluís sirera",
       "link": "https://ivc.gva.es/val/escena-val/programacio-escena/teatre-rialto-de-valencia-escena/ix-laboratori-de-dramaturgia-insula-dramataria-josep-lluis-sirera-v",
       "pubDate": "",
-      "event_start": "2026-12-09",
+      "event_start": "2026-12-10",
       "event_end": "2026-12-20",
       "place": "Teatro Rialto, València"
     },
