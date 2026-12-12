@@ -306,42 +306,12 @@
     51719,
     51728,
     51734,
-    51740
+    51740,
+    51746,
+    51753,
+    51762
   ],
   "log": [
-    {
-      "post_id": 50736,
-      "title": "Barraca del Tío Aranda en El Palmar: visitas guiadas en noviembre de 2026, horario y precio",
-      "link": "https://valenciatribal.com/barraca-tio-aranda-el-palmar-visitas-noviembre-2026/",
-      "processed_at": "2026-11-10T22:22:17.368028+00:00",
-      "facebook_published": false,
-      "instagram_published": false,
-      "errors": [
-        "Instagram: HTTP 400 calling https://graph.instagram.com/v21.0/17841438488090248/media: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AoXzWiVCAe1vt0fQuH7CPzO\"}}"
-      ]
-    },
-    {
-      "post_id": 50739,
-      "title": "VoluntariJazz 2026 en el Jardín Botánico de València: fechas, entradas desde 8 € y programa",
-      "link": "https://valenciatribal.com/voluntarijazz-2026-jardin-botanico-valencia/",
-      "processed_at": "2026-11-11T09:22:31.005598+00:00",
-      "facebook_published": false,
-      "instagram_published": false,
-      "errors": [
-        "Instagram: HTTP 400 calling https://graph.instagram.com/v21.0/17841438488090248/media: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A7oMZIA95tqLp6fMDubAAWQ\"}}"
-      ]
-    },
-    {
-      "post_id": 50740,
-      "title": "Mundial de Superbike 2027 en Cheste: del 2 al 4 de abril, entradas desde 22,50 € y cómo llegar",
-      "link": "https://valenciatribal.com/mundial-superbike-2027-cheste-circuit-ricardo-tormo/",
-      "processed_at": "2026-11-11T09:22:33.381553+00:00",
-      "facebook_published": false,
-      "instagram_published": false,
-      "errors": [
-        "Instagram: HTTP 400 calling https://graph.instagram.com/v21.0/17841438488090248/media: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AlG9wOowDQlvWUFIG2V0MWt\"}}"
-      ]
-    },
     {
       "post_id": 50741,
       "title": "Concierto de Musicâme France en San Juan del Hospital: 20 de noviembre de 2026, dos pases y entradas desde 20 €",
@@ -1269,6 +1239,33 @@
       "title": "Hens en el Roig Arena de València: «Una Mudanza Tour» el 11 de diciembre de 2026, entradas desde 26 €",
       "link": "https://valenciatribal.com/hens-una-mudanza-tour-roig-arena-valencia-11-diciembre-2026/",
       "processed_at": "2026-12-11T16:23:20.181491+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51746,
+      "title": "«La Colección del IVAM hasta hoy» en València: horario, precio y entrada gratis hasta abril de 2028",
+      "link": "https://valenciatribal.com/coleccion-ivam-hasta-hoy-valencia-horario-precio/",
+      "processed_at": "2026-12-12T08:20:19.502648+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51753,
+      "title": "Ruta guiada en bici por l’Albufera desde València: precio desde 35 €, horario y recorrido",
+      "link": "https://valenciatribal.com/ruta-guiada-bici-albufera-valencia-precio-horario/",
+      "processed_at": "2026-12-12T08:20:32.410653+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51762,
+      "title": "«La función que sale mal» en el Teatro Olympia de València: del 7 al 25 de abril de 2027, horarios y entradas desde 22 €",
+      "link": "https://valenciatribal.com/la-funcion-que-sale-mal-teatro-olympia-valencia-2027/",
+      "processed_at": "2026-12-12T08:20:46.191329+00:00",
       "facebook_published": false,
       "instagram_published": true,
       "errors": []
