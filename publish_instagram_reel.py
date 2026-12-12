@@ -143,6 +143,9 @@ MAX_DAILY_FB_REELS = int(os.getenv("MAX_DAILY_FB_REELS", "2"))
 # Ventanas (hora de España, inicio incluido y fin excluido); cubren retrasos de GitHub Actions
 FB_WINDOWS = ((14, 18), (20, 24))
 FB_MIN_INTERVAL_MINUTES = 110
+# Pausa temporal de Facebook: no se publica antes de esta fecha (hora de España).
+# Instagram y YouTube no se ven afectados. Se reanuda sola ese día.
+FB_PAUSED_UNTIL = datetime.date(2026, 12, 19)
 
 
 def get_facebook_publication_stats(s3_client) -> Tuple[int, Optional[datetime.datetime]]:
@@ -1194,6 +1197,9 @@ def publish_facebook_reel(video_url: str, description: str, title: str = "", tim
 
 def facebook_slot_open(s3_client, spain_hour: Optional[int], check_schedule: bool) -> bool:
     """Decide si en esta ejecución toca publicar en Facebook (2/día en horas pico, sin duplicados)."""
+    if get_spain_datetime()[0].date() < FB_PAUSED_UNTIL:
+        logger.info(f"⏸️ Facebook en pausa hasta el {FB_PAUSED_UNTIL:%d/%m/%Y}.")
+        return False
     fb_today, last_fb = get_facebook_publication_stats(s3_client)
     logger.info(f"📊 Facebook hoy: {fb_today}/{MAX_DAILY_FB_REELS}")
     if fb_today >= MAX_DAILY_FB_REELS:
