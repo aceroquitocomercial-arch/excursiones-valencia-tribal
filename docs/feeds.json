@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T20:37:39.655661+00:00",
+  "generated_at": "2026-12-13T09:03:54.074419+00:00",
   "items": [
     {
       "source": "visitvalencia_agenda",
@@ -243,15 +243,6 @@
       "event_start": "2026-12-10",
       "event_end": "2026-12-20",
       "place": "Teatro Rialto, València"
-    },
-    {
-      "source": "ivc_agenda",
-      "title": "La x nit del circ valencià",
-      "link": "https://ivc.gva.es/val/ivc-val/programacio-ivc/la-x-nit-del-circ-valencia-vv",
-      "pubDate": "",
-      "event_start": "2026-12-12",
-      "event_end": "2026-12-12",
-      "place": "Plaza de la Ermita de Picassent"
     },
     {
       "source": "ivc_agenda",
