@@ -1,6 +1,12 @@
 {
-  "generated_at": "2026-12-14T00:47:42.828459+00:00",
+  "generated_at": "2026-12-14T15:31:29.519103+00:00",
   "items": [
+    {
+      "source": "visitvalencia_agenda",
+      "title": "València, Capital Europea de la Innovación 2027: así se refleja en la experiencia de visitar la ciudad",
+      "link": "https://www.visitvalencia.com/noticias/valencia-capital-europea-de-la-innovacion-2027-como-mejora-experiencia-turistica",
+      "pubDate": "Mon, 14 Dec 2026 12:00:00 +0100"
+    },
     {
       "source": "visitvalencia_agenda",
       "title": "FMS World Series 2026 en Roig Arena",
@@ -12,12 +18,6 @@
       "title": "Exposiciones, talleres y visitas guiadas en el CCCC",
       "link": "https://www.visitvalencia.com/agenda-valencia/exposiciones-talleres-y-visitas-guiadas-en-el-cccc",
       "pubDate": "Sat, 12 Dec 2026 13:00:00 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "València, Capital Europea de la Innovación 2027: así se refleja en la experiencia de visitar la ciudad",
-      "link": "https://www.visitvalencia.com/noticias/valencia-capital-europea-de-la-innovacion-2027-como-mejora-experiencia-turistica",
-      "pubDate": "Fri, 11 Dec 2026 15:15:55 +0100"
     },
     {
       "source": "visitvalencia_agenda",
@@ -210,6 +210,14 @@
       "title": "Obsequios muy valencianos para el Día de la Madre",
       "link": "https://blog.visitvalencia.com/regalos-dia-de-la-madre-valencia",
       "pubDate": "Wed, 29 Apr 2026 09:00:00 GMT"
+    },
+    {
+      "source": "dival_agenda",
+      "title": "Vila del Nadal",
+      "link": "https://turisme.dival.es/turist_agenda/vila-de-nadal/",
+      "pubDate": "Fri, 11 Dec 2026 12:15:34 +0000",
+      "event_start": "2026-12-18",
+      "event_end": "2027-01-05"
     },
     {
       "source": "dival_agenda",
