@@ -315,64 +315,14 @@
     51801,
     51810,
     51816,
-    51823
+    51823,
+    51832,
+    51839,
+    51846,
+    51854,
+    51861
   ],
   "log": [
-    {
-      "post_id": 50789,
-      "title": "Balls al Carrer 2026-2027 en València: bailes valencianos cada domingo, del 8 de noviembre al 25 de abril",
-      "link": "https://valenciatribal.com/balls-al-carrer-valencia-2026-2027-bailes-valencianos-domingos/",
-      "processed_at": "2026-11-12T13:03:48.946909+00:00",
-      "facebook_published": false,
-      "instagram_published": false,
-      "errors": [
-        "Instagram: HTTP 400 calling https://graph.instagram.com/v21.0/17841438488090248/media: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"APezMNgaG_iEsadbdqdTrjT\"}}"
-      ]
-    },
-    {
-      "post_id": 50796,
-      "title": "Barco de la Navidad 2026 en La Marina de València: fechas, horarios y precio (10,55 €)",
-      "link": "https://valenciatribal.com/barco-de-la-navidad-la-marina-valencia-2026/",
-      "processed_at": "2026-11-12T20:48:11.470166+00:00",
-      "facebook_published": false,
-      "instagram_published": false,
-      "errors": [
-        "Instagram: HTTP 400 calling https://graph.instagram.com/v21.0/17841438488090248/media: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A3KR5lcxEfDBphYZiIlmzmi\"}}"
-      ]
-    },
-    {
-      "post_id": 50806,
-      "title": "Nino Bravo Rock & Corazón en Roig Arena: 6 de marzo de 2027, entradas desde 33 €",
-      "link": "https://valenciatribal.com/nino-bravo-rock-corazon-roig-arena-valencia-6-marzo-2027/",
-      "processed_at": "2026-11-13T08:46:43.406085+00:00",
-      "facebook_published": false,
-      "instagram_published": false,
-      "errors": [
-        "Instagram: HTTP 400 calling https://graph.instagram.com/v21.0/17841438488090248/media: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A9Um0RyrEDD_s9ghRYofv7A\"}}"
-      ]
-    },
-    {
-      "post_id": 50814,
-      "title": "1.000 músicos en la Plaza de la Reina de València: concierto de Santa Cecilia el 15 de noviembre de 2026, gratis",
-      "link": "https://valenciatribal.com/concierto-1000-musicos-plaza-de-la-reina-valencia-santa-cecilia-15-noviembre-2026/",
-      "processed_at": "2026-11-13T22:22:56.415393+00:00",
-      "facebook_published": false,
-      "instagram_published": false,
-      "errors": [
-        "Instagram: HTTP 400 calling https://graph.instagram.com/v21.0/17841438488090248/media: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AX1CoOJAjn2QI85GvLf9uln\"}}"
-      ]
-    },
-    {
-      "post_id": 50819,
-      "title": "I Premios València Music City 2026 en el Palau de la Música: 16 de noviembre, 19:00 h",
-      "link": "https://valenciatribal.com/premios-valencia-music-city-palau-de-la-musica-16-noviembre-2026/",
-      "processed_at": "2026-11-13T22:22:58.735590+00:00",
-      "facebook_published": false,
-      "instagram_published": false,
-      "errors": [
-        "Instagram: HTTP 400 calling https://graph.instagram.com/v21.0/17841438488090248/media: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A-ohwwthLZDQGgHvThQiKgS\"}}"
-      ]
-    },
     {
       "post_id": 50823,
       "title": "Mercadillo solidario de objetos perdidos del aeropuerto en Manises: 21 de noviembre de 2026",
@@ -1269,6 +1219,51 @@
       "errors": [
         "Instagram: HTTP 500 calling https://graph.facebook.com/v21.0/17841438488090248/media: {\"error\":{\"code\":1,\"message\":\"An unknown error occurred\",\"error_subcode\":99}}"
       ]
+    },
+    {
+      "post_id": 51832,
+      "title": "C. Marí en Roig Arena (València): 28 de enero de 2027, precio y horario",
+      "link": "https://valenciatribal.com/c-mari-primer-peak-tour-roig-arena-valencia-28-enero-2027/",
+      "processed_at": "2026-12-14T21:40:13.682330+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51839,
+      "title": "Navidad en el Palau de la Música de València 2026: conciertos del 17 al 30 de diciembre, precios y entradas gratis",
+      "link": "https://valenciatribal.com/navidad-palau-de-la-musica-valencia-2026-conciertos-programa/",
+      "processed_at": "2026-12-14T21:40:26.039193+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51846,
+      "title": "Mercado de Navidad de la Ciudad de las Artes y las Ciencias 2026: fechas, horario y talleres",
+      "link": "https://valenciatribal.com/mercado-navidad-ciudad-de-las-artes-y-las-ciencias-valencia-2026/",
+      "processed_at": "2026-12-14T21:40:42.153119+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51854,
+      "title": "Jurassic Game en el Teatro Olympia de València: 29 de diciembre de 2026 y 21 de febrero de 2027, desde 16 €",
+      "link": "https://valenciatribal.com/jurassic-game-teatro-olympia-valencia-2026-2027/",
+      "processed_at": "2026-12-14T21:40:55.951786+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51861,
+      "title": "Europeo de Atletismo en Pista Cubierta València 2027: del 4 al 7 de marzo, entradas desde 8 €",
+      "link": "https://valenciatribal.com/europeo-atletismo-pista-cubierta-valencia-2027-entradas-horarios/",
+      "processed_at": "2026-12-14T21:41:08.781259+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
     }
   ],
   "seeded_at": "2026-09-24T04:42:36.926414+00:00"
