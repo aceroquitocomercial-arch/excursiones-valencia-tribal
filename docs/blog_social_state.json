@@ -320,42 +320,12 @@
     51839,
     51846,
     51854,
-    51861
+    51861,
+    51870,
+    51876,
+    51882
   ],
   "log": [
-    {
-      "post_id": 50823,
-      "title": "Mercadillo solidario de objetos perdidos del aeropuerto en Manises: 21 de noviembre de 2026",
-      "link": "https://valenciatribal.com/mercadillo-solidario-objetos-perdidos-aeropuerto-manises-2026/",
-      "processed_at": "2026-11-14T09:25:33.502858+00:00",
-      "facebook_published": false,
-      "instagram_published": false,
-      "errors": [
-        "Instagram: HTTP 400 calling https://graph.instagram.com/v21.0/17841438488090248/media: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AkFVHBTPuU4WXZN6z1ySIhq\"}}"
-      ]
-    },
-    {
-      "post_id": 50824,
-      "title": "Exposición MEMPHIS Milano en el MuVIM de València: fechas, horario y entrada gratuita",
-      "link": "https://valenciatribal.com/exposicion-memphis-milano-muvim-valencia/",
-      "processed_at": "2026-11-14T09:25:36.653041+00:00",
-      "facebook_published": false,
-      "instagram_published": false,
-      "errors": [
-        "Instagram: HTTP 400 calling https://graph.instagram.com/v21.0/17841438488090248/media: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AEduQ3Gu6bnvTqPtxPXezYv\"}}"
-      ]
-    },
-    {
-      "post_id": 50825,
-      "title": "Jules Verne 200 en el Museo de las Ciencias de València: fechas, precio y horario",
-      "link": "https://valenciatribal.com/jules-verne-200-museo-ciencias-valencia/",
-      "processed_at": "2026-11-14T09:25:39.444702+00:00",
-      "facebook_published": false,
-      "instagram_published": false,
-      "errors": [
-        "Instagram: HTTP 400 calling https://graph.instagram.com/v21.0/17841438488090248/media: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"Ad9jIuQ8jNFZhakiNbWTday\"}}"
-      ]
-    },
     {
       "post_id": 50891,
       "title": "Visita guiada al Palau de les Arts de València: horarios, precio y qué se ve",
@@ -1261,6 +1231,33 @@
       "title": "Europeo de Atletismo en Pista Cubierta València 2027: del 4 al 7 de marzo, entradas desde 8 €",
       "link": "https://valenciatribal.com/europeo-atletismo-pista-cubierta-valencia-2027-entradas-horarios/",
       "processed_at": "2026-12-14T21:41:08.781259+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51870,
+      "title": "«Rocío Dúrcal es inolvidable» en el Teatre Talia de València: fechas, horarios y entradas desde 18 €",
+      "link": "https://valenciatribal.com/rocio-durcal-es-inolvidable-teatre-talia-valencia-marzo-2027/",
+      "processed_at": "2026-12-15T15:43:35.584052+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51876,
+      "title": "La Pegatina en el Roig Arena de València: «Salas del Barrio» el 10 de diciembre de 2027",
+      "link": "https://valenciatribal.com/la-pegatina-salas-del-barrio-roig-arena-valencia-10-diciembre-2027/",
+      "processed_at": "2026-12-15T15:43:50.080492+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51882,
+      "title": "Navidad en Mercader (Cabanyal, València): talleres, mercadillo y fiesta hasta el 24 de diciembre de 2026",
+      "link": "https://valenciatribal.com/navidad-mercader-cabanyal-valencia-2026/",
+      "processed_at": "2026-12-15T15:44:03.696370+00:00",
       "facebook_published": false,
       "instagram_published": true,
       "errors": []
