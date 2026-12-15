@@ -1,11 +1,119 @@
 {
-  "generated_at": "2026-12-14T15:31:29.519103+00:00",
+  "generated_at": "2026-12-15T12:35:20.747461+00:00",
   "items": [
+    {
+      "source": "visitvalencia_agenda",
+      "title": "Exposición del Ninot de las Fallas 2027 en el Museu de les Ciències",
+      "link": "https://www.visitvalencia.com/agenda-valencia/exposicion-ninot-fallas-2026",
+      "pubDate": "Tue, 15 Dec 2026 10:00:00 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
+      "title": "Todo lo que necesitas saber sobre las Fallas de València",
+      "link": "https://www.visitvalencia.com/agenda-valencia/fiestas/las-fallas-de-valencia/preguntas",
+      "pubDate": "Tue, 15 Dec 2026 10:00:00 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
+      "title": "«La Ratonera», el clásico teatral de Agatha Christie en València",
+      "link": "https://www.visitvalencia.com/agenda-valencia/la-ratonera-el-clasico-teatral-de-agatha-christie-en-valencia",
+      "pubDate": "Tue, 15 Dec 2026 10:00:00 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
+      "title": "La exposición «Extraterrestres» llega a CaixaForum València",
+      "link": "https://www.visitvalencia.com/agenda-valencia/la-exposicion-extraterrestres-llega-caixaforum-valencia",
+      "pubDate": "Tue, 15 Dec 2026 09:00:00 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
+      "title": "IV Semana Cultural de la Naranja en Carcaixent",
+      "link": "https://www.visitvalencia.com/agenda-valencia/iv-semana-cultural-de-la-naranja-en-carcaixent",
+      "pubDate": "Mon, 14 Dec 2026 21:30:12 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
+      "title": "Concierto «Nadal per a un nounat» en la Iglesia de los Santos Juanes",
+      "link": "https://www.visitvalencia.com/agenda-valencia/concierto-nadal-un-nounat-en-la-iglesia-de-los-santos-juanes",
+      "pubDate": "Mon, 14 Dec 2026 19:55:44 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
+      "title": "Comedia «¿Quieres pecar conmigo?» en el Teatre Talia",
+      "link": "https://www.visitvalencia.com/agenda-valencia/comedia-quieres-pecar-conmigo-en-el-teatre-talia",
+      "pubDate": "Mon, 14 Dec 2026 17:54:21 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
+      "title": "Comedia musical «El otro lado de la cama» en el Teatre Talia",
+      "link": "https://www.visitvalencia.com/agenda-valencia/comedia-musical-el-otro-lado-de-la-cama-en-el-teatre-talia",
+      "pubDate": "Mon, 14 Dec 2026 17:54:13 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
+      "title": "Tragicomedia «Género de dudas» en el Teatre Talia",
+      "link": "https://www.visitvalencia.com/agenda-valencia/tragicomedia-genero-de-dudas-en-el-teatre-talia",
+      "pubDate": "Mon, 14 Dec 2026 17:54:09 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
+      "title": "«Lázaro 3.0»: el Lazarillo de Tormes en el Teatre Talia",
+      "link": "https://www.visitvalencia.com/agenda-valencia/lazaro-30-el-lazarillo-de-tormes-en-el-teatre-talia",
+      "pubDate": "Mon, 14 Dec 2026 17:51:58 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
+      "title": "Programa de Fallas 2027",
+      "link": "https://www.visitvalencia.com/agenda-valencia/programa-de-fallas-2027",
+      "pubDate": "Mon, 14 Dec 2026 16:15:31 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
+      "title": "La Central llena el Parc Central de València de actividades navideñas gratuitas",
+      "link": "https://www.visitvalencia.com/agenda-valencia/la-central-llena-el-parc-central-de-valencia-de-actividades-navidenas-gratuitas",
+      "pubDate": "Mon, 14 Dec 2026 12:59:25 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
+      "title": "Navega con Papá Noel en València: vuelve el Barco de la Navidad a La Marina",
+      "link": "https://www.visitvalencia.com/agenda-valencia/navega-con-papa-noel-en-valencia-vuelve-el-barco-de-la-navidad-la-marina",
+      "pubDate": "Mon, 14 Dec 2026 12:40:00 +0100"
+    },
     {
       "source": "visitvalencia_agenda",
       "title": "València, Capital Europea de la Innovación 2027: así se refleja en la experiencia de visitar la ciudad",
       "link": "https://www.visitvalencia.com/noticias/valencia-capital-europea-de-la-innovacion-2027-como-mejora-experiencia-turistica",
       "pubDate": "Mon, 14 Dec 2026 12:00:00 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
+      "title": "La Cubana presenta «La cuisine de ma cousine» en el Teatro Olympia",
+      "link": "https://www.visitvalencia.com/agenda-valencia/la-cubana-presenta-la-cuisine-de-ma-cousine-en-el-teatro-olympia",
+      "pubDate": "Sun, 13 Dec 2026 21:34:38 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
+      "title": "Vita Imana y MorphiuM descargan su metal en la Sala Moon",
+      "link": "https://www.visitvalencia.com/agenda-valencia/vita-imana-y-morphium-descargan-su-metal-en-la-sala-moon",
+      "pubDate": "Sun, 13 Dec 2026 19:48:14 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
+      "title": "Ana Carla Maza presenta «Alamar» en la Sala Moon",
+      "link": "https://www.visitvalencia.com/agenda-valencia/ana-carla-maza-presenta-alamar-en-la-sala-moon",
+      "pubDate": "Sun, 13 Dec 2026 19:31:36 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
+      "title": "Milongas Extremas llevan a Extremoduro a la Sala Jerusalem",
+      "link": "https://www.visitvalencia.com/agenda-valencia/milongas-extremas-llevan-extremoduro-la-sala-jerusalem",
+      "pubDate": "Sun, 13 Dec 2026 19:03:14 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
+      "title": "Festival «Love to Rock 2027» en València",
+      "link": "https://www.visitvalencia.com/agenda-valencia/festival-love-rock-2027-en-valencia",
+      "pubDate": "Sun, 13 Dec 2026 11:55:03 +0100"
     },
     {
       "source": "visitvalencia_agenda",
@@ -42,114 +150,6 @@
       "title": "Obra de teatro «Las chicas del 27» en el Teatre Talia",
       "link": "https://www.visitvalencia.com/agenda-valencia/obra-de-teatro-las-chicas-del-27-en-el-teatre-talia",
       "pubDate": "Thu, 10 Dec 2026 21:18:25 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "C. Marí arranca su gira «Primer Peak Tour» en Roig Arena",
-      "link": "https://www.visitvalencia.com/agenda-valencia/c-mari-arranca-su-gira-primer-peak-tour-en-roig-arena",
-      "pubDate": "Thu, 10 Dec 2026 20:56:51 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "Comedia «La función que sale mal» en València",
-      "link": "https://www.visitvalencia.com/agenda-valencia/comedia-la-funcion-que-sale-mal-en-valencia",
-      "pubDate": "Thu, 10 Dec 2026 14:32:44 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "El Corte Inglés",
-      "link": "https://www.visitvalencia.com/que-hacer-valencia/de-compras-en-valencia/centros-comerciales/corte-ingles",
-      "pubDate": "Thu, 10 Dec 2026 13:00:00 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "Agenda de Navidad 2026: descubre los mejores planes",
-      "link": "https://www.visitvalencia.com/navidad",
-      "pubDate": "Thu, 10 Dec 2026 12:29:40 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "Espectáculos pirotécnicos de Navidad los sábados en el Ayuntamiento",
-      "link": "https://www.visitvalencia.com/agenda-valencia/espectaculos-pirotecnicos-de-navidad-los-sabados-en-el-ayuntamiento",
-      "pubDate": "Thu, 10 Dec 2026 11:58:03 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "Disfruta de l’Albufera de València en bici",
-      "link": "https://www.visitvalencia.com/agenda-valencia/disfruta-de-lalbufera-de-valencia-en-bici",
-      "pubDate": "Thu, 10 Dec 2026 11:38:51 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "Conciertos de la Pérgola de la Marina: sábados de música en directo y almuerzos junto al mar",
-      "link": "https://www.visitvalencia.com/agenda-valencia/conciertos-de-la-pergola-de-la-marina-sabados-de-musica-en-directo-y-almuerzos",
-      "pubDate": "Thu, 10 Dec 2026 10:36:00 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "Disfruta de la Navidad en el Palau de la Música de València",
-      "link": "https://www.visitvalencia.com/agenda-valencia/disfruta-de-la-navidad-en-el-palau-de-la-musica-de-valencia",
-      "pubDate": "Thu, 10 Dec 2026 10:31:12 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "Exposición «La Colección del IVAM hasta hoy» en València",
-      "link": "https://www.visitvalencia.com/agenda-valencia/exposicion-la-coleccion-del-ivam-hasta-hoy-en-valencia",
-      "pubDate": "Thu, 10 Dec 2026 10:00:00 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "Fiestas de Nochevieja 2026 en València: cenas de gala, fiestas y planes especiales",
-      "link": "https://www.visitvalencia.com/agenda-valencia/fiestas-de-nochevieja-2026-en-valencia-cenas-de-gala-fiestas-y-planes-especiales",
-      "pubDate": "Thu, 10 Dec 2026 09:00:00 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "«Trestias»: show de humor en el Teatre Talia",
-      "link": "https://www.visitvalencia.com/agenda-valencia/trestias-show-de-humor-en-el-teatre-talia",
-      "pubDate": "Thu, 10 Dec 2026 09:00:00 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "Mercado de Navidad y actividades en la Ciudad de las Artes y las Ciencias",
-      "link": "https://www.visitvalencia.com/agenda-valencia/mercado-de-navidad-y-actividades-en-la-ciudad-de-las-artes-y-las-ciencias",
-      "pubDate": "Thu, 10 Dec 2026 08:20:12 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "Espectáculo de dinosaurios «Jurassic Game» en València",
-      "link": "https://www.visitvalencia.com/agenda-valencia/espectaculo-de-dinosaurios-jurassic-game-en-valencia",
-      "pubDate": "Thu, 10 Dec 2026 08:13:22 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "Campeonato Europeo de Atletismo 2027 en València",
-      "link": "https://www.visitvalencia.com/agenda-valencia/campeonato-europeo-de-atletismo-2027-en-valencia",
-      "pubDate": "Thu, 10 Dec 2026 08:09:21 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "Espectáculo «Rocío Dúrcal es inolvidable» en València",
-      "link": "https://www.visitvalencia.com/agenda-valencia/espectaculo-rocio-durcal-es-inolvidable-en-valencia",
-      "pubDate": "Thu, 10 Dec 2026 07:53:36 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "Concierto de La Pegatina en Roig Arena",
-      "link": "https://www.visitvalencia.com/agenda-valencia/concierto-de-la-pegatina-en-roig-arena",
-      "pubDate": "Wed, 09 Dec 2026 22:28:47 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "Navidad en Mercader: cena toscana, vinos de Requena y talleres",
-      "link": "https://www.visitvalencia.com/agenda-valencia/navidad-en-mercader-cena-toscana-vinos-de-requena-y-talleres",
-      "pubDate": "Wed, 09 Dec 2026 22:04:27 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "Visita la cúpula de las Escuelas Pías en València",
-      "link": "https://www.visitvalencia.com/agenda-valencia/visita-la-cupula-de-las-escuelas-pias-en-valencia",
-      "pubDate": "Wed, 09 Dec 2026 14:00:00 +0100"
     },
     {
       "source": "visitvalencia_blog",
