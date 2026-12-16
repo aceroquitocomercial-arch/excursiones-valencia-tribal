@@ -323,64 +323,14 @@
     51861,
     51870,
     51876,
-    51882
+    51882,
+    51890,
+    51895,
+    51900,
+    51905,
+    51912
   ],
   "log": [
-    {
-      "post_id": 50891,
-      "title": "Visita guiada al Palau de les Arts de València: horarios, precio y qué se ve",
-      "link": "https://valenciatribal.com/visita-guiada-palau-de-les-arts-valencia-horarios-precio/",
-      "processed_at": "2026-11-16T21:09:37.897297+00:00",
-      "facebook_published": false,
-      "instagram_published": false,
-      "errors": [
-        "Instagram: HTTP 400 calling https://graph.instagram.com/v21.0/17841438488090248/media: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AaWSCnxY47Nej0WGMA6X_fO\"}}"
-      ]
-    },
-    {
-      "post_id": 50898,
-      "title": "Recitales de voz y piano en Les Arts de València 2026-2027: Bartoli y Lang Lang, fechas y entradas",
-      "link": "https://valenciatribal.com/recitales-voz-y-piano-les-arts-valencia-2026-2027/",
-      "processed_at": "2026-11-16T21:09:40.746557+00:00",
-      "facebook_published": false,
-      "instagram_published": false,
-      "errors": [
-        "Instagram: HTTP 400 calling https://graph.instagram.com/v21.0/17841438488090248/media: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AhWmcjgAnSzw_I6-IhhxR4Y\"}}"
-      ]
-    },
-    {
-      "post_id": 50905,
-      "title": "Jardín del Turia en València: 9 km de parque, qué ver y cómo recorrerlo",
-      "link": "https://valenciatribal.com/jardin-del-turia-valencia-que-ver-como-recorrerlo/",
-      "processed_at": "2026-11-16T21:09:43.524973+00:00",
-      "facebook_published": false,
-      "instagram_published": false,
-      "errors": [
-        "Instagram: HTTP 400 calling https://graph.instagram.com/v21.0/17841438488090248/media: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A7ZPT-J3YuZ9Ze3C8Ux7001\"}}"
-      ]
-    },
-    {
-      "post_id": 50947,
-      "title": "Lohengrin en el Palau de les Arts de València: del 10 al 22 de diciembre de 2026",
-      "link": "https://valenciatribal.com/lohengrin-palau-de-les-arts-valencia-diciembre-2026/",
-      "processed_at": "2026-11-17T12:44:48.497898+00:00",
-      "facebook_published": false,
-      "instagram_published": false,
-      "errors": [
-        "Instagram: HTTP 400 calling https://graph.instagram.com/v21.0/17841438488090248/media: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AMNi2SiWJqHgomy-Fgzqd1T\"}}"
-      ]
-    },
-    {
-      "post_id": 50948,
-      "title": "Taller de tufting en València: haz tu propia alfombra en EP Custom Rug (precio y horarios)",
-      "link": "https://valenciatribal.com/taller-tufting-valencia-alfombra-ep-custom-rug/",
-      "processed_at": "2026-11-17T12:44:51.137933+00:00",
-      "facebook_published": false,
-      "instagram_published": false,
-      "errors": [
-        "Instagram: HTTP 400 calling https://graph.instagram.com/v21.0/17841438488090248/media: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"A0dXdWhnEKqEUjL18bttWi1\"}}"
-      ]
-    },
     {
       "post_id": 50949,
       "title": "Torneo de vóley playa en la Malvarrosa (València): 22 de noviembre de 2026, precio e inscripción",
@@ -1258,6 +1208,51 @@
       "title": "Navidad en Mercader (Cabanyal, València): talleres, mercadillo y fiesta hasta el 24 de diciembre de 2026",
       "link": "https://valenciatribal.com/navidad-mercader-cabanyal-valencia-2026/",
       "processed_at": "2026-12-15T15:44:03.696370+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51890,
+      "title": "Exposición «Extraterrestres» en CaixaForum València: precio y horario hasta el 5 de abril de 2027",
+      "link": "https://valenciatribal.com/exposicion-extraterrestres-caixaforum-valencia-2026/",
+      "processed_at": "2026-12-16T18:17:06.021058+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51895,
+      "title": "Mostra de la Taronja de Carcaixent 2026: gratis del 18 al 20 de diciembre",
+      "link": "https://valenciatribal.com/mostra-taronja-carcaixent-2026-semana-naranja/",
+      "processed_at": "2026-12-16T18:17:19.842818+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51900,
+      "title": "Concierto «Nadal per a un nounat» en los Santos Juanes de Valencia: 28 de diciembre de 2026, 10 €",
+      "link": "https://valenciatribal.com/concierto-nadal-per-a-un-nounat-santos-juanes-valencia-2026/",
+      "processed_at": "2026-12-16T18:17:31.993847+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51905,
+      "title": "«¿Quieres pecar conmigo?» en el Teatre Talia de València: del 21 de abril al 9 de mayo de 2027",
+      "link": "https://valenciatribal.com/quieres-pecar-conmigo-teatre-talia-valencia-abril-mayo-2027/",
+      "processed_at": "2026-12-16T18:17:44.611044+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51912,
+      "title": "«El otro lado de la cama» en el Teatre Talia de València: fechas, precio y horarios 2027",
+      "link": "https://valenciatribal.com/el-otro-lado-de-la-cama-teatre-talia-valencia-2027/",
+      "processed_at": "2026-12-16T18:17:58.145546+00:00",
       "facebook_published": false,
       "instagram_published": true,
       "errors": []
