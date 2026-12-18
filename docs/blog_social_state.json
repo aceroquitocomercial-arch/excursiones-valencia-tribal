@@ -337,38 +337,12 @@
     51959,
     51970,
     51974,
-    51978
+    51978,
+    51985,
+    51991,
+    51997
   ],
   "log": [
-    {
-      "post_id": 51037,
-      "title": "Tribunal de las Aguas de Valencia: cada jueves a las 12:00 en la Catedral, gratis",
-      "link": "https://valenciatribal.com/tribunal-de-las-aguas-valencia-jueves-catedral/",
-      "processed_at": "2026-11-19T18:28:14.549491+00:00",
-      "facebook_published": false,
-      "instagram_published": false,
-      "errors": [
-        "Instagram: HTTP 400 calling https://graph.instagram.com/v21.0/17841438488090248/media: {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":0,\"fbtrace_id\":\"AjK3KWR2vA3jd7xbWHQjyLs\"}}"
-      ]
-    },
-    {
-      "post_id": 51067,
-      "title": "«Toscana» en el Teatre Talia de València: comedia con Enrique Arce del 18 de noviembre al 13 de diciembre de 2026",
-      "link": "https://valenciatribal.com/toscana-comedia-enrique-arce-teatre-talia-valencia-2026/",
-      "processed_at": "2026-11-20T16:57:33.077405+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
-    {
-      "post_id": 51068,
-      "title": "Noche de Burbujas & Ostras en Borgia Winebar (València): cena maridaje el 16 de diciembre de 2026",
-      "link": "https://valenciatribal.com/noche-burbujas-ostras-borgia-winebar-valencia-16-diciembre-2026/",
-      "processed_at": "2026-11-20T16:57:48.769481+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
     {
       "post_id": 51084,
       "title": "Concurso de All i Pebre 2026 en el Port de Catarroja: 23 de noviembre, horario y programa",
@@ -1244,6 +1218,33 @@
       "title": "Programa de Fallas 2027 en València: fechas, horarios y actos principales",
       "link": "https://valenciatribal.com/programa-fallas-2027-valencia-fechas-horarios/",
       "processed_at": "2026-12-18T13:56:44.014901+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51985,
+      "title": "Fiesta de Nochevieja 2026 en València: campanadas, música y fuegos artificiales gratis el 31 de diciembre",
+      "link": "https://valenciatribal.com/fiesta-nochevieja-plaza-ayuntamiento-valencia-2026/",
+      "processed_at": "2026-12-18T18:38:55.388604+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51991,
+      "title": "Navidad en El Puig de Santa Maria 2026: Papá Noel, visitas guiadas y rutas del 18 al 27 de diciembre",
+      "link": "https://valenciatribal.com/navidad-el-puig-santa-maria-2026-visitas-guiadas-papa-noel/",
+      "processed_at": "2026-12-18T18:39:08.170107+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 51997,
+      "title": "MUV! 2027, Festival de Música Urbana de València: fechas del 26 y 27 de febrero en los Poblados Marítimos",
+      "link": "https://valenciatribal.com/muv-2027-festival-musica-urbana-valencia-poblados-maritimos/",
+      "processed_at": "2026-12-18T18:39:21.943929+00:00",
       "facebook_published": false,
       "instagram_published": true,
       "errors": []
