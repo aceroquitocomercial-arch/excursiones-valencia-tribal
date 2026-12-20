@@ -143,9 +143,9 @@ MAX_DAILY_FB_REELS = int(os.getenv("MAX_DAILY_FB_REELS", "2"))
 # Ventanas (hora de España, inicio incluido y fin excluido); cubren retrasos de GitHub Actions
 FB_WINDOWS = ((14, 18), (20, 24))
 FB_MIN_INTERVAL_MINUTES = 110
-# Pausa temporal de Facebook: no se publica antes de esta fecha (hora de España).
-# Instagram y YouTube no se ven afectados. Se reanuda sola ese día.
-FB_PAUSED_UNTIL = datetime.date(2026, 12, 19)
+# Pausa INDEFINIDA de Facebook (decidida el 20/12/2026): no se publica antes de esta fecha.
+# Instagram y YouTube no se ven afectados. Para reanudar, poner una fecha real (p. ej. la de hoy).
+FB_PAUSED_UNTIL = datetime.date(2099, 12, 31)
 
 
 def get_facebook_publication_stats(s3_client) -> Tuple[int, Optional[datetime.datetime]]:
