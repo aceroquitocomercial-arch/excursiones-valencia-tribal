@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T01:58:14.519842+00:00",
+  "generated_at": "2026-12-21T08:45:31.229189+00:00",
   "items": [
     {
       "source": "visitvalencia_agenda",
@@ -117,12 +117,6 @@
     },
     {
       "source": "visitvalencia_agenda",
-      "title": "Fiesta de la Naranja en Carcaixent",
-      "link": "https://www.visitvalencia.com/agenda-valencia/fiesta-de-la-naranja-en-carcaixent",
-      "pubDate": "Mon, 14 Dec 2026 21:30:12 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
       "title": "Concierto «Nadal per a un nounat» en la Iglesia de los Santos Juanes",
       "link": "https://www.visitvalencia.com/agenda-valencia/concierto-nadal-un-nounat-en-la-iglesia-de-los-santos-juanes",
       "pubDate": "Mon, 14 Dec 2026 19:55:44 +0100"
@@ -150,6 +144,12 @@
       "title": "«Lázaro 3.0»: el Lazarillo de Tormes en el Teatre Talia",
       "link": "https://www.visitvalencia.com/agenda-valencia/lazaro-30-el-lazarillo-de-tormes-en-el-teatre-talia",
       "pubDate": "Mon, 14 Dec 2026 17:51:58 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
+      "title": "Programa de Fallas 2027",
+      "link": "https://www.visitvalencia.com/agenda-valencia/programa-de-fallas-2027",
+      "pubDate": "Mon, 14 Dec 2026 16:15:31 +0100"
     },
     {
       "source": "visitvalencia_blog",
