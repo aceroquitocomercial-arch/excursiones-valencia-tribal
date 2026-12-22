@@ -340,27 +340,11 @@
     51978,
     51985,
     51991,
-    51997
+    51997,
+    52011,
+    52018
   ],
   "log": [
-    {
-      "post_id": 51084,
-      "title": "Concurso de All i Pebre 2026 en el Port de Catarroja: 23 de noviembre, horario y programa",
-      "link": "https://valenciatribal.com/concurso-all-i-pebre-port-catarroja-2026/",
-      "processed_at": "2026-11-20T22:58:52.852861+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
-    {
-      "post_id": 51088,
-      "title": "Restaurante Alegal en València: cenas con espectáculo y DJ los viernes y sábados hasta el 20 de marzo de 2027",
-      "link": "https://valenciatribal.com/restaurante-alegal-valencia-cenas-espectaculo-viernes-sabados/",
-      "processed_at": "2026-11-20T22:59:07.699874+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
     {
       "post_id": 51092,
       "title": "Patacona Fest en La Casa de la Mar (Alboraya): Aslándticos y Bèrnia el 28 y 29 de noviembre de 2026",
@@ -1245,6 +1229,24 @@
       "title": "MUV! 2027, Festival de Música Urbana de València: fechas del 26 y 27 de febrero en los Poblados Marítimos",
       "link": "https://valenciatribal.com/muv-2027-festival-musica-urbana-valencia-poblados-maritimos/",
       "processed_at": "2026-12-18T18:39:21.943929+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 52011,
+      "title": "«La clemenza di Tito» en Les Arts de València: del 21 al 31 de enero de 2027, fechas y entradas",
+      "link": "https://valenciatribal.com/la-clemenza-di-tito-les-arts-valencia-enero-2027/",
+      "processed_at": "2026-12-22T18:17:58.673008+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 52018,
+      "title": "Cenas con maridaje en Alenar (València): 13 y 27 de enero de 2027",
+      "link": "https://valenciatribal.com/cenas-con-maridaje-alenar-valencia-enero-2027/",
+      "processed_at": "2026-12-22T18:18:09.811048+00:00",
       "facebook_published": false,
       "instagram_published": true,
       "errors": []
