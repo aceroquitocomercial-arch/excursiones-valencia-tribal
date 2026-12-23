@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T21:54:50.584165+00:00",
+  "generated_at": "2026-12-23T02:09:57.639932+00:00",
   "items": [
     {
       "source": "visitvalencia_agenda",
@@ -210,16 +210,39 @@
       "title": "9 planes en el mar que no puedes perderte en València |Visit Valencia",
       "link": "https://blog.visitvalencia.com/9-planes-en-el-mar-valencia",
       "pubDate": "Thu, 02 Jul 2026 23:00:00 GMT"
-    }
-  ],
-  "errors": [
-    {
-      "source": "dival_agenda",
-      "error": "URLError: <urlopen error timed out>"
     },
     {
-      "source": "ivc_agenda",
-      "error": "URLError: <urlopen error [Errno 111] Connection refused>"
+      "source": "dival_agenda",
+      "title": "Vila del Nadal",
+      "link": "https://turisme.dival.es/turist_agenda/vila-de-nadal/",
+      "pubDate": "Fri, 11 Dec 2026 12:15:34 +0000",
+      "event_start": "2026-12-18",
+      "event_end": "2027-01-05"
+    },
+    {
+      "source": "dival_agenda",
+      "title": "Mostra Artesania de Mercat de Colon",
+      "link": "https://turisme.dival.es/turist_agenda/mostra-artesania-de-mercat-de-colon/",
+      "pubDate": "Thu, 10 Dec 2026 09:29:59 +0000",
+      "event_start": "2026-12-17",
+      "event_end": "2027-01-05"
+    },
+    {
+      "source": "dival_agenda",
+      "title": "Navidad, Temps d’estar",
+      "link": "https://turisme.dival.es/turist_agenda/navidad-temps-destar/",
+      "pubDate": "Wed, 09 Dec 2026 12:19:36 +0000",
+      "event_start": "2026-12-09",
+      "event_end": "2027-01-06"
+    },
+    {
+      "source": "dival_agenda",
+      "title": "Calendario turístico en la provincia de València diciembre",
+      "link": "https://turisme.dival.es/turist_agenda/calendario-turistico-en-la-provincia-de-valencia-diciembre/",
+      "pubDate": "Wed, 02 Dec 2026 12:10:14 +0000",
+      "event_start": "2026-12-01",
+      "event_end": "2026-12-31"
     }
-  ]
+  ],
+  "errors": []
 }
