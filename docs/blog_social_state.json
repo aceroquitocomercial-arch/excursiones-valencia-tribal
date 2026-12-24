@@ -344,36 +344,12 @@
     52011,
     52018,
     52029,
-    52036
+    52036,
+    52045,
+    52051,
+    52057
   ],
   "log": [
-    {
-      "post_id": 51102,
-      "title": "Pecos en Roig Arena (València): «Concierto para una despedida» el 19 de diciembre de 2027",
-      "link": "https://valenciatribal.com/pecos-roig-arena-valencia-19-diciembre-2027/",
-      "processed_at": "2026-11-21T12:02:34.228402+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
-    {
-      "post_id": 51122,
-      "title": "The Cat Empire en el Auditorio del Roig Arena (València): 19 de mayo de 2027, «Bells Of Midnight»",
-      "link": "https://valenciatribal.com/the-cat-empire-roig-arena-valencia-19-mayo-2027/",
-      "processed_at": "2026-11-21T19:13:19.354051+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
-    {
-      "post_id": 51123,
-      "title": "Paulo Londra en el Roig Arena (València): 25 de marzo de 2027, gira de «entre CIELOS»",
-      "link": "https://valenciatribal.com/paulo-londra-roig-arena-valencia-25-marzo-2027/",
-      "processed_at": "2026-11-21T19:13:36.871716+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
     {
       "post_id": 51124,
       "title": "Qué comprar en Valencia como recuerdo: 8 souvenirs auténticos y dónde encontrarlos",
@@ -1251,6 +1227,33 @@
       "title": "Exposición de Antonio Gisbert en el Museo de Bellas Artes de València: gratis desde el 9 de marzo de 2027",
       "link": "https://valenciatribal.com/exposicion-gisbert-museo-bellas-artes-valencia-2027/",
       "processed_at": "2026-12-24T09:23:24.717322+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 52045,
+      "title": "Dos siglos de paisaje en el Museo de Bellas Artes de València: fechas 2027 y entrada gratis",
+      "link": "https://valenciatribal.com/exposicion-dos-siglos-de-paisaje-bellas-artes-valencia-2027/",
+      "processed_at": "2026-12-24T21:35:49.157573+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 52051,
+      "title": "Reinas en tierra extraña en el Museo de Bellas Artes de València: fechas 2027 y entrada gratis",
+      "link": "https://valenciatribal.com/reinas-en-tierra-extrana-museo-bellas-artes-valencia-2027/",
+      "processed_at": "2026-12-24T21:36:05.922564+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 52057,
+      "title": "Colecciones Masaveu. Arte textil en el Museo de Bellas Artes de València: fechas y entrada gratis",
+      "link": "https://valenciatribal.com/colecciones-masaveu-arte-textil-valencia-2027/",
+      "processed_at": "2026-12-24T21:36:19.382483+00:00",
       "facebook_published": false,
       "instagram_published": true,
       "errors": []
