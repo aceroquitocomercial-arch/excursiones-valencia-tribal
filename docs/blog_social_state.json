@@ -342,27 +342,11 @@
     51991,
     51997,
     52011,
-    52018
+    52018,
+    52029,
+    52036
   ],
   "log": [
-    {
-      "post_id": 51092,
-      "title": "Patacona Fest en La Casa de la Mar (Alboraya): Aslándticos y Bèrnia el 28 y 29 de noviembre de 2026",
-      "link": "https://valenciatribal.com/patacona-fest-casa-de-la-mar-alboraya-noviembre-2026/",
-      "processed_at": "2026-11-20T22:59:21.827652+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
-    {
-      "post_id": 51101,
-      "title": "Experiencias enoturísticas en la finca El Renegado (Caudete de las Fuentes): precios desde 20 € y horarios",
-      "link": "https://valenciatribal.com/experiencias-enoturisticas-finca-el-renegado-caudete-de-las-fuentes/",
-      "processed_at": "2026-11-21T12:02:22.997940+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
     {
       "post_id": 51102,
       "title": "Pecos en Roig Arena (València): «Concierto para una despedida» el 19 de diciembre de 2027",
@@ -1247,6 +1231,26 @@
       "title": "Cenas con maridaje en Alenar (València): 13 y 27 de enero de 2027",
       "link": "https://valenciatribal.com/cenas-con-maridaje-alenar-valencia-enero-2027/",
       "processed_at": "2026-12-22T18:18:09.811048+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 52029,
+      "title": "Exposición de KUZU «Las aventuras de Mr. Bud» en València: gratis del 21 al 28 de diciembre de 2026",
+      "link": "https://valenciatribal.com/exposicion-kuzu-mr-bud-sala-ciutat-vella-valencia/",
+      "processed_at": "2026-12-24T09:23:16.691084+00:00",
+      "facebook_published": false,
+      "instagram_published": false,
+      "errors": [
+        "Instagram: HTTP 400 calling https://graph.facebook.com/v21.0/17841438488090248/media_publish: {\"error\":{\"message\":\"Media ID is not available\",\"code\":9007,\"type\":\"OAuthException\",\"error_subcode\":2207027,\"is_transient\":false,\"error_user_msg\":\"El archivo multimedia no está listo para publicar; espera un momento\",\"error_user_title\":\"No se puede publicar\",\"fbtrace_id\":\"AUy4DuAi8xC-W7sPLpsYFRh\"}}"
+      ]
+    },
+    {
+      "post_id": 52036,
+      "title": "Exposición de Antonio Gisbert en el Museo de Bellas Artes de València: gratis desde el 9 de marzo de 2027",
+      "link": "https://valenciatribal.com/exposicion-gisbert-museo-bellas-artes-valencia-2027/",
+      "processed_at": "2026-12-24T09:23:24.717322+00:00",
       "facebook_published": false,
       "instagram_published": true,
       "errors": []
