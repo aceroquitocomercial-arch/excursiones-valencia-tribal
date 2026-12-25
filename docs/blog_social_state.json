@@ -350,36 +350,12 @@
     52057,
     52065,
     52072,
-    52079
+    52079,
+    52086,
+    52093,
+    52100
   ],
   "log": [
-    {
-      "post_id": 51175,
-      "title": "Yerai Cortés presenta «Popular» en Les Arts de València: 27 de noviembre de 2026, precio y horario",
-      "link": "https://valenciatribal.com/yerai-cortes-popular-les-arts-valencia-27-noviembre-2026/",
-      "processed_at": "2026-11-23T21:19:39.018053+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
-    {
-      "post_id": 51176,
-      "title": "«Corta el cable rojo» en el Teatre Talia de València: del 11 de diciembre de 2026 al 17 de enero de 2027",
-      "link": "https://valenciatribal.com/corta-el-cable-rojo-teatre-talia-valencia-diciembre-2026-enero-2027/",
-      "processed_at": "2026-11-23T21:19:56.376545+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
-    {
-      "post_id": 51188,
-      "title": "Gran Premio de MotoGP de la Comunitat Valenciana 2026 en Cheste: fechas, entradas y cómo llegar",
-      "link": "https://valenciatribal.com/gran-premio-motogp-comunitat-valenciana-cheste-2026/",
-      "processed_at": "2026-11-24T16:06:39.946903+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
     {
       "post_id": 51189,
       "title": "Cremà y piromusical en las Torres de Serranos por los 10 años de las Fallas como Patrimonio UNESCO: 30 de noviembre de 2026, gratis",
@@ -1257,6 +1233,33 @@
       "title": "Pablo López en el Roig Arena de València: 27 de mayo de 2027, desde 30,80 €",
       "link": "https://valenciatribal.com/pablo-lopez-roig-arena-valencia-27-mayo-2027/",
       "processed_at": "2026-12-25T08:31:55.525668+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 52086,
+      "title": "La Cabra Mecánica en el Roig Arena (València): 30 aniversario, 21 de mayo de 2027",
+      "link": "https://valenciatribal.com/la-cabra-mecanica-roig-arena-valencia-21-mayo-2027/",
+      "processed_at": "2026-12-25T21:12:36.763924+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 52093,
+      "title": "Nil Moliner en el Roig Arena de València: 14 de mayo de 2027, entradas desde 39,60 €",
+      "link": "https://valenciatribal.com/nil-moliner-roig-arena-valencia-14-mayo-2027/",
+      "processed_at": "2026-12-25T21:12:50.797447+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 52100,
+      "title": "Los Invaders en el Roig Arena de València: 8 de mayo de 2027, desde 19,80 €",
+      "link": "https://valenciatribal.com/los-invaders-roig-arena-valencia-8-mayo-2027/",
+      "processed_at": "2026-12-25T21:13:04.261091+00:00",
       "facebook_published": false,
       "instagram_published": true,
       "errors": []
