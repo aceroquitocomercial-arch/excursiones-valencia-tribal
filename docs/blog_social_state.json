@@ -353,36 +353,12 @@
     52079,
     52086,
     52093,
-    52100
+    52100,
+    52107,
+    52114,
+    52121
   ],
   "log": [
-    {
-      "post_id": 51189,
-      "title": "Cremà y piromusical en las Torres de Serranos por los 10 años de las Fallas como Patrimonio UNESCO: 30 de noviembre de 2026, gratis",
-      "link": "https://valenciatribal.com/crema-piromusical-torres-de-serranos-aniversario-unesco-fallas-2026/",
-      "processed_at": "2026-11-24T16:07:02.880355+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
-    {
-      "post_id": 51190,
-      "title": "València Art & Design Walks: rutas guiadas de arte y diseño en Valencia, fechas de diciembre de 2026 y precio",
-      "link": "https://valenciatribal.com/valencia-art-design-walks-rutas-arte-diseno-valencia-2026/",
-      "processed_at": "2026-11-24T16:07:18.735977+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
-    {
-      "post_id": 51206,
-      "title": "Gara Durán en la Sala Jerusalem de Valencia: 5 de febrero de 2027, entradas desde 20 €",
-      "link": "https://valenciatribal.com/gara-duran-sala-jerusalem-valencia-5-febrero-2027/",
-      "processed_at": "2026-11-25T00:42:25.769328+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
     {
       "post_id": 51213,
       "title": "La Flama Flamenco en el Teatro Ateneo Mercantil de Valencia: 5 de diciembre de 2026, desde 22 €",
@@ -1260,6 +1236,33 @@
       "title": "Los Invaders en el Roig Arena de València: 8 de mayo de 2027, desde 19,80 €",
       "link": "https://valenciatribal.com/los-invaders-roig-arena-valencia-8-mayo-2027/",
       "processed_at": "2026-12-25T21:13:04.261091+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 52107,
+      "title": "Rulo y la Contrabanda en el Roig Arena de València: 7 de mayo de 2027, entradas desde 36,30 €",
+      "link": "https://valenciatribal.com/rulo-y-la-contrabanda-roig-arena-valencia-7-mayo-2027/",
+      "processed_at": "2026-12-26T14:21:47.362412+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 52114,
+      "title": "Miguel Serna «Emotional» en el Roig Arena de València: 10 de abril de 2027, horario y entradas agotadas",
+      "link": "https://valenciatribal.com/miguel-serna-emotional-roig-arena-valencia-10-abril-2027/",
+      "processed_at": "2026-12-26T14:22:00.256176+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 52121,
+      "title": "Rubén Simeó «Partita Zero» en el Roig Arena de València: 20 de marzo de 2027, desde 27,50 €",
+      "link": "https://valenciatribal.com/ruben-simeo-partita-zero-roig-arena-valencia-20-marzo-2027/",
+      "processed_at": "2026-12-26T14:22:13.254738+00:00",
       "facebook_published": false,
       "instagram_published": true,
       "errors": []
