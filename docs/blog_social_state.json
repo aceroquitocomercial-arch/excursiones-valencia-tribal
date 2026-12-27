@@ -356,27 +356,11 @@
     52100,
     52107,
     52114,
-    52121
+    52121,
+    52135,
+    52141
   ],
   "log": [
-    {
-      "post_id": 51213,
-      "title": "La Flama Flamenco en el Teatro Ateneo Mercantil de Valencia: 5 de diciembre de 2026, desde 22 €",
-      "link": "https://valenciatribal.com/la-flama-flamenco-ateneo-mercantil-valencia-5-diciembre-2026/",
-      "processed_at": "2026-11-25T00:42:39.282534+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
-    {
-      "post_id": 51219,
-      "title": "Jardí Electrònic en el Jardí de les Hespèrides de Valencia: 12 de diciembre de 2026, desde 8 €",
-      "link": "https://valenciatribal.com/jardi-electronic-jardi-hesperides-valencia-12-diciembre-2026/",
-      "processed_at": "2026-11-25T00:42:51.312439+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
     {
       "post_id": 51239,
       "title": "MotoGP Fan Fest 2026 en València: gratis del 25 al 29 de noviembre en la Ciutat de les Arts i les Ciències",
@@ -1263,6 +1247,24 @@
       "title": "Rubén Simeó «Partita Zero» en el Roig Arena de València: 20 de marzo de 2027, desde 27,50 €",
       "link": "https://valenciatribal.com/ruben-simeo-partita-zero-roig-arena-valencia-20-marzo-2027/",
       "processed_at": "2026-12-26T14:22:13.254738+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 52135,
+      "title": "Wade «In The Hood» en el Roig Arena de València: 7 de febrero de 2027, horario y precio",
+      "link": "https://valenciatribal.com/wade-in-the-hood-roig-arena-valencia-7-febrero-2027/",
+      "processed_at": "2026-12-27T08:07:44.155152+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 52141,
+      "title": "Dani Martín en el Roig Arena de València: 15 de mayo de 2027, horario y precio",
+      "link": "https://valenciatribal.com/dani-martin-roig-arena-valencia-15-mayo-2027/",
+      "processed_at": "2026-12-27T08:07:56.421827+00:00",
       "facebook_published": false,
       "instagram_published": true,
       "errors": []
