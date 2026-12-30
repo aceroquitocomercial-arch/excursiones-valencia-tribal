@@ -361,36 +361,12 @@
     52141,
     52150,
     52156,
-    52162
+    52162,
+    52177,
+    52183,
+    52189
   ],
   "log": [
-    {
-      "post_id": 51247,
-      "title": "Salón del Cómic de València 2027 en Feria València: fechas, entradas y qué hay",
-      "link": "https://valenciatribal.com/salon-del-comic-valencia-2027-feria-valencia/",
-      "processed_at": "2026-11-25T19:18:13.124227+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
-    {
-      "post_id": 51254,
-      "title": "Navidad en el Centro de Arte Hortensia Herrero 2026: talleres, visitas nocturnas y precios",
-      "link": "https://valenciatribal.com/navidad-centro-arte-hortensia-herrero-valencia-2026/",
-      "processed_at": "2026-11-25T19:18:27.699940+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
-    {
-      "post_id": 51261,
-      "title": "Encendido de las luces de Navidad en València 2026: 4 de diciembre en la plaza del Ayuntamiento",
-      "link": "https://valenciatribal.com/encendido-luces-navidad-valencia-2026/",
-      "processed_at": "2026-11-25T19:18:40.775074+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
     {
       "post_id": 51320,
       "title": "Puente de diciembre 2026 desde Valencia: excursiones del 5 al 8 de diciembre",
@@ -1268,6 +1244,33 @@
       "title": "Rutas guiadas gratis por galerías de arte de València con LAVAC: 29 de diciembre de 2026",
       "link": "https://valenciatribal.com/rutas-guiadas-galerias-arte-valencia-lavac-29-diciembre-2026/",
       "processed_at": "2026-12-27T19:56:54.181528+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 52177,
+      "title": "Cabalgata de Reyes de València 2027: 5 de enero, horario, recorrido y sillas a 4 €",
+      "link": "https://valenciatribal.com/cabalgata-reyes-magos-valencia-2027-horario-recorrido/",
+      "processed_at": "2026-12-30T22:17:52.246263+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 52183,
+      "title": "Roscón de Reyes gigante en València: 4 de enero de 2027 en la plaza del Ayuntamiento",
+      "link": "https://valenciatribal.com/roscon-reyes-gigante-plaza-ayuntamiento-valencia-2027/",
+      "processed_at": "2026-12-30T22:18:04.653117+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 52189,
+      "title": "Coros y danzas gratis en València: del 2 al 4 de enero de 2027 en el Patriarca y los barrios",
+      "link": "https://valenciatribal.com/coros-danzas-gratis-valencia-enero-2027-patriarca-barrios/",
+      "processed_at": "2026-12-30T22:18:15.903955+00:00",
       "facebook_published": false,
       "instagram_published": true,
       "errors": []
