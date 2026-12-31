@@ -364,18 +364,10 @@
     52162,
     52177,
     52183,
-    52189
+    52189,
+    52198
   ],
   "log": [
-    {
-      "post_id": 51320,
-      "title": "Puente de diciembre 2026 desde Valencia: excursiones del 5 al 8 de diciembre",
-      "link": "https://valenciatribal.com/excursiones-puente-diciembre-2026-valencia/",
-      "processed_at": "2026-11-26T02:21:25.099560+00:00",
-      "facebook_published": false,
-      "instagram_published": true,
-      "errors": []
-    },
     {
       "post_id": 51326,
       "title": "L’Entourloop en Roig Arena (València): concierto el 3 de abril de 2027, horario y cómo llegar",
@@ -1271,6 +1263,15 @@
       "title": "Coros y danzas gratis en València: del 2 al 4 de enero de 2027 en el Patriarca y los barrios",
       "link": "https://valenciatribal.com/coros-danzas-gratis-valencia-enero-2027-patriarca-barrios/",
       "processed_at": "2026-12-30T22:18:15.903955+00:00",
+      "facebook_published": false,
+      "instagram_published": true,
+      "errors": []
+    },
+    {
+      "post_id": 52198,
+      "title": "Iria Goti y Valencia Cambra en San Juan del Hospital: concierto el 15 de enero de 2027, entradas y programa",
+      "link": "https://valenciatribal.com/iria-goti-valencia-cambra-san-juan-del-hospital-15-enero-2027/",
+      "processed_at": "2026-12-31T10:08:16.343446+00:00",
       "facebook_published": false,
       "instagram_published": true,
       "errors": []
