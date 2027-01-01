@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:19:12.061563+00:00",
+  "generated_at": "2027-01-01T08:04:54.818776+00:00",
   "items": [
     {
       "source": "visitvalencia_agenda",
@@ -12,12 +12,6 @@
       "title": "Concierto de Iria Goti y Valencia Cambra en San Juan del Hospital",
       "link": "https://www.visitvalencia.com/agenda-valencia/concierto-de-iria-goti-y-valencia-cambra-en-san-juan-del-hospital",
       "pubDate": "Wed, 30 Dec 2026 12:20:33 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "Despide el año corriendo por València en la San Silvestre 2026",
-      "link": "https://www.visitvalencia.com/agenda-valencia/despide-el-ano-corriendo-por-valencia-en-la-san-silvestre-2026",
-      "pubDate": "Wed, 30 Dec 2026 10:19:53 +0100"
     },
     {
       "source": "visitvalencia_agenda",
@@ -150,6 +144,12 @@
       "title": "Celebra los 30 años de La Cabra Mecánica en Roig Arena",
       "link": "https://www.visitvalencia.com/agenda-valencia/celebra-los-30-anos-de-la-cabra-mecanica-en-roig-arena",
       "pubDate": "Sun, 20 Dec 2026 12:48:02 +0100"
+    },
+    {
+      "source": "visitvalencia_agenda",
+      "title": "Concierto de Nil Moliner en Roig Arena",
+      "link": "https://www.visitvalencia.com/agenda-valencia/concierto-de-nil-moliner-en-roig-arena",
+      "pubDate": "Sun, 20 Dec 2026 12:42:18 +0100"
     },
     {
       "source": "visitvalencia_blog",
