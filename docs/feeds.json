@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T03:20:57.181480+00:00",
+  "generated_at": "2027-01-02T11:19:37.360870+00:00",
   "items": [
     {
       "source": "visitvalencia_agenda",
@@ -60,12 +60,6 @@
       "title": "Mercado de Navidad y actividades en la Ciudad de las Artes y las Ciencias",
       "link": "https://www.visitvalencia.com/agenda-valencia/mercado-de-navidad-y-actividades-en-la-ciudad-de-las-artes-y-las-ciencias",
       "pubDate": "Wed, 30 Dec 2026 08:20:12 +0100"
-    },
-    {
-      "source": "visitvalencia_agenda",
-      "title": "Nochevieja en València: drones y fuegos artificiales",
-      "link": "https://www.visitvalencia.com/agenda-valencia/nochevieja-en-valencia-drones-y-fuegos-artificiales",
-      "pubDate": "Sun, 27 Dec 2026 13:49:43 +0100"
     },
     {
       "source": "visitvalencia_agenda",
@@ -152,6 +146,12 @@
       "pubDate": "Sun, 20 Dec 2026 12:42:18 +0100"
     },
     {
+      "source": "visitvalencia_agenda",
+      "title": "Los Invaders actúan en Roig Arena",
+      "link": "https://www.visitvalencia.com/agenda-valencia/los-invaders-actuan-en-roig-arena",
+      "pubDate": "Sun, 20 Dec 2026 12:33:57 +0100"
+    },
+    {
       "source": "visitvalencia_blog",
       "title": "7 rutas de senderismo cerca de València",
       "link": "https://blog.visitvalencia.com/rutas-senderismo-valencia",
@@ -234,6 +234,87 @@
       "pubDate": "Wed, 09 Dec 2026 12:19:36 +0000",
       "event_start": "2026-12-09",
       "event_end": "2027-01-06"
+    },
+    {
+      "source": "ivc_agenda",
+      "title": "Jove orquestra de la generalitat - trobada d'hivern",
+      "link": "https://ivc.gva.es/val/ivc-val/programacio-ivc/jove-orquestra-de-la-generalitat-trobada-dhivern-ala-v",
+      "pubDate": "",
+      "event_start": "2027-01-03",
+      "event_end": "2027-01-03",
+      "place": "ADDA Auditori de la Diputació d'Alacant"
+    },
+    {
+      "source": "ivc_agenda",
+      "title": "Jove orquestra de la generalitat - trobada d'hivern",
+      "link": "https://ivc.gva.es/val/ivc-val/programacio-ivc/jove-orquestra-de-la-generalitat-trobada-dhivern-vlc-v",
+      "pubDate": "",
+      "event_start": "2027-01-04",
+      "event_end": "2027-01-04",
+      "place": "Auditorio del Palau de les Arts, Valencia"
+    },
+    {
+      "source": "ivc_agenda",
+      "title": "Huérfanos",
+      "link": "https://ivc.gva.es/val/escena-val/programacio-escena/teatre-rialto-de-valencia-escena/huerfanos-vv",
+      "pubDate": "",
+      "event_start": "2027-01-08",
+      "event_end": "2027-01-10",
+      "place": "Teatro Rialto, València"
+    },
+    {
+      "source": "ivc_agenda",
+      "title": "El nudo gordiano",
+      "link": "https://ivc.gva.es/val/escena-val/programacio-escena/teatre-rialto-de-valencia-escena/el-nudo-gordiano-vv",
+      "pubDate": "",
+      "event_start": "2027-01-09",
+      "event_end": "2027-01-10",
+      "place": "Teatro Rialto, València"
+    },
+    {
+      "source": "ivc_agenda",
+      "title": "Medea (historia de un ghosting)",
+      "link": "https://ivc.gva.es/val/escena-val/programacio-escena/teatre-rialto-de-valencia-escena/medea-historia-de-un-ghosting-v",
+      "pubDate": "",
+      "event_start": "2027-01-14",
+      "event_end": "2027-01-17",
+      "place": "Teatro Rialto, València"
+    },
+    {
+      "source": "ivc_agenda",
+      "title": "El aguante",
+      "link": "https://ivc.gva.es/val/escena-val/programacio-escena/teatre-rialto-de-valencia-escena/el-aguante-r-vv-27",
+      "pubDate": "",
+      "event_start": "2027-01-21",
+      "event_end": "2027-01-31",
+      "place": "Teatro Rialto, València"
+    },
+    {
+      "source": "ivc_agenda",
+      "title": "La ira de narciso",
+      "link": "https://ivc.gva.es/val/escena-val/programacio-escena/teatre-principal-de-valencia-escena/la-ira-de-narciso-v",
+      "pubDate": "",
+      "event_start": "2027-01-23",
+      "event_end": "2027-01-24",
+      "place": "Teatre Principal de València al Teatre Martín i Soler, Valencia"
+    },
+    {
+      "source": "ivc_agenda",
+      "title": "La gaviota, ensayo abierto",
+      "link": "https://ivc.gva.es/val/escena-val/programacio-escena/teatre-principal-de-valencia-escena/la-gaviota-ensayo-abierto-v",
+      "pubDate": "",
+      "event_start": "2027-01-29",
+      "event_end": "2027-01-31",
+      "place": "Teatre Principal de València al Teatre Martín i Soler, Valencia"
+    },
+    {
+      "source": "ivc_agenda",
+      "title": "Il teatro della devozione",
+      "link": "https://ivc.gva.es/val/ivc-val/programacio-ivc/il-teatro-della-devozione2-v",
+      "pubDate": "",
+      "event_start": "2027-01-31",
+      "event_end": "2027-01-31",
+      "place": "Iglesia Monasterio de San Miquel dels Reis, Valencia"
     }
   ],
   "errors": []
